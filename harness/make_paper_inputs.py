@@ -291,6 +291,117 @@ def main() -> None:
         m("sensEaMin", f"{min(e_vals):.2f}"); m("sensEaMax", f"{max(e_vals):.2f}")
         m("sensScenarios", len(scen)); m("sensDLowMax", max(d_low)); m("sensDLowMin", min(d_low))
 
+
+    # ---------- empirical policy churn (real repositories) ----------
+    churn_path = os.path.join(RES, "empirical_churn.json")
+    if os.path.exists(churn_path):
+        ch = json.load(open(churn_path))
+        tag = {"open-policy-agent/gatekeeper-library": "Gk", "kyverno/policies": "Ky", "aquasecurity/trivy-checks": "Tr",
+               "Checkmarx/kics": "Ki", "kubescape/regolibrary": "Rg"}
+        repos = sorted(ch["repos"], key=lambda r: r["mean_rate_per_hour"])
+        act = [r for r in repos if r["interval_stats_reported"]]
+        m("churnRepos", len(repos)); m("churnActive", len(act))
+        m("churnCommits", fmt_int(sum(r["policy_commits"] for r in repos)))
+        m("churnFirstParent", fmt_int(sum(r["first_parent_commits"] for r in repos)))
+        m("churnWindowDays", round(ch["window_hours"] / 24))
+        m("churnMinGaps", 10)
+        f4 = lambda x: f"{x:.4f}"
+        for r in repos:
+            t = tag[r["repo"]]
+            m(f"churnN{t}", fmt_int(r["policy_commits"])); m(f"churnRate{t}", f4(r["mean_rate_per_hour"]))
+            m(f"churnMonth{t}", f"{r['peak_30d_rate_per_hour']:.3f}")
+            m(f"churnPeakOne{t}", r["peak_1h"]); m(f"churnPeakDay{t}", r["peak_24h"])
+            m(f"churnActiveDays{t}", r["active_days"])
+        m("churnRateMin", f4(repos[0]["mean_rate_per_hour"])); m("churnRateMax", f4(repos[-1]["mean_rate_per_hour"]))
+        m("churnActRateMin", f4(act[0]["mean_rate_per_hour"]))
+        m("churnWeekMax", f"{168 * repos[-1]['mean_rate_per_hour']:.1f}")
+        months = [r["peak_30d_rate_per_hour"] for r in repos]
+        m("churnMonthMin", f"{min(months):.3f}"); m("churnMonthMax", f"{max(months):.3f}")
+        m("churnActMonthMin", f"{min(r['peak_30d_rate_per_hour'] for r in act):.3f}")
+        m("churnPeakOneMax", max(r["peak_1h"] for r in repos)); m("churnPeakDayMax", max(r["peak_24h"] for r in repos))
+        m("churnPeakOneMinAct", min(r["peak_1h"] for r in act))
+        le1 = [100 * r["frac_gap_le_1h"] for r in act]
+        m("churnLeOneMin", f"{min(le1):.0f}"); m("churnLeOneMax", f"{max(le1):.0f}")
+        m("churnPoisLeOneMax", f"{100 * max(r['poisson_frac_gap_le_1h'] for r in act):.1f}")
+        m("churnLeDayMin", f"{100 * min(r['frac_gap_le_24h'] for r in act):.0f}")
+        m("churnLeDayMax", f"{100 * max(r['frac_gap_le_24h'] for r in act):.0f}")
+        m("churnPoisLeDayMax", f"{100 * max(r['poisson_frac_gap_le_24h'] for r in act):.0f}")
+        m("churnCvMin", f"{min(r['gap_cv'] for r in act):.1f}"); m("churnCvMax", f"{max(r['gap_cv'] for r in act):.1f}")
+        m("churnEpMaxSize", max(r["episode_max_size"] for r in act))
+        mult = [100 * r["frac_commits_in_multi_episodes"] for r in act]
+        m("churnMultiMin", f"{min(mult):.0f}"); m("churnMultiMax", f"{max(mult):.0f}")
+        m("churnBots", sum(r["bot_policy_commits"] for r in repos))
+        busiest = max(repos, key=lambda r: r["peak_1h"])
+        m("churnPeakOneRepo", busiest["short"])
+        hdr = (r"\begin{tabular}{@{}llrrrrrrrrr@{}}", r"\toprule",
+               r"Library & HEAD & Policy & \multicolumn{2}{c}{Rate (changes/h)} & \multicolumn{2}{c}{Peak count} & "
+               r"\multicolumn{2}{c}{Gap (h)} & Gaps $\le$1\,h & CV \\",
+               r"\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}",
+               r" & & commits & mean & busiest 30\,d & 1\,h & 24\,h & median & p10 / p25 & (Poisson) & \\", r"\midrule")
+        lines = list(hdr)
+        nd = lambda x, f: "--" if x is None else f.format(x)
+        for r in repos:
+            hh = lambda x: "$<$0.01" if x < 0.005 else f"{x:.2f}"
+            gaps = "--" if r["gap_p10_h"] is None else f"{hh(r['gap_p10_h'])} / {hh(r['gap_p25_h'])}"
+            le = "--" if r["frac_gap_le_1h"] is None else \
+                f"{100 * r['frac_gap_le_1h']:.0f}\\% ({100 * r['poisson_frac_gap_le_1h']:.1f}\\%)"
+            lines.append(f"{r['short']} & \\code{{{r['head_sha'][:8]}}} & "
+                         f"{r['policy_commits']} & {f4(r['mean_rate_per_hour'])} & {r['peak_30d_rate_per_hour']:.3f} & "
+                         f"{r['peak_1h']} & {r['peak_24h']} & {nd(r['gap_median_h'], '{:.1f}')} & {gaps} & {le} & "
+                         f"{nd(r['gap_cv'], '{:.1f}')} \\\\")
+        lines += [r"\bottomrule", r"\end{tabular}"]
+        open(os.path.join(GEN, "churn_table.tex"), "w").write("\n".join(lines) + "\n")
+
+    tr_path = os.path.join(RES, "trace_replay.csv")
+    if os.path.exists(tr_path):
+        tr = list(csv.DictReader(open(tr_path)))
+        tag_ag = json.load(open(os.path.join(RES, "trace_agreement.json")))
+        m("traceVersions", fmt_int(tag_ag["ptc"]["versions"])); m("tracePairs", fmt_int(tag_ag["ptc"]["pairs"]))
+        m("traceMismatch", sum(a["mismatched_pairs"] for a in tag_ag.values()))
+        order = [r["short"] for r in sorted(json.load(open(churn_path))["repos"], key=lambda r: r["mean_rate_per_hour"])]
+        names = [n for n in order if any(r["repo"] == n for r in tr)]
+        m("traceSlices", len({r["slice"] for r in tr}))
+        lines = [r"\begin{tabular}{@{}llrrrrrrrr@{}}", r"\toprule",
+                 r"Library & Change & Changes & \multicolumn{2}{c}{(a) stale} & (b) & (c) & (d) & "
+                 r"\multicolumn{2}{c}{(e) stale} \\", r"\cmidrule(lr){4-5}\cmidrule(lr){9-10}",
+                 r" & times & & all & worst slice & drift & re-pr. & re-pr. & 1\,h & 4\,h \\", r"\midrule"]
+        st = collections.defaultdict(list)
+        for k, name in enumerate(names):
+            if k:
+                lines.append(r"\addlinespace")
+            for kind in ("trace", "poisson"):
+                rr = [r for r in tr if r["repo"] == name and r["arrivals"] == kind]
+                tot = collections.Counter()
+                for r in rr:
+                    for h, v in r.items():
+                        if h not in ("repo", "arrivals", "slice"):
+                            tot[h] += int(v)
+                n = tot["approvals"]
+                pc = lambda key: 100 * tot[key] / n
+                worst = max(100 * int(r["stale_exec:a_stored"]) / int(r["approvals"]) for r in rr)
+                for key in ("stale_exec:a_stored", "reprompts:c_digest", "reprompts:d_digest_decision",
+                            "stale_exec:e_ttl_1h", "stale_exec:e_ttl_4h"):
+                    st[(kind, key)].append(pc(key))
+                st[(kind, "worst")].append(worst)
+                st[(kind, "e1count")].append(tot["stale_exec:e_ttl_1h"])
+                st[(kind, "approvals")].append(n)
+                label = "real" if kind == "trace" else "Poisson"
+                lines.append(f"{name if kind == 'trace' else ''} & {label} & {tot['changes']} & "
+                             f"{pc('stale_exec:a_stored'):.2f} & {worst:.2f} & {pc('drift_exec:b_reeval'):.3f} & "
+                             f"{pc('reprompts:c_digest'):.2f} & {pc('reprompts:d_digest_decision'):.3f} & "
+                             f"{pc('stale_exec:e_ttl_1h'):.3f} & {pc('stale_exec:e_ttl_4h'):.3f} \\\\")
+        lines += [r"\bottomrule", r"\end{tabular}"]
+        open(os.path.join(GEN, "trace_table.tex"), "w").write("\n".join(lines) + "\n")
+        m("traceApprovals", fmt_int(st[("trace", "approvals")][0]))
+        for kind, P_ in (("trace", "T"), ("poisson", "P")):
+            for key, nm, f in (("stale_exec:a_stored", "A", "{:.2f}"), ("reprompts:c_digest", "C", "{:.2f}"),
+                               ("reprompts:d_digest_decision", "D", "{:.3f}"), ("stale_exec:e_ttl_1h", "E", "{:.3f}"),
+                               ("worst", "W", "{:.2f}")):
+                m(f"trace{P_}{nm}Min", f.format(min(st[(kind, key)]))); m(f"trace{P_}{nm}Max", f.format(max(st[(kind, key)])))
+            m(f"trace{P_}EOneCountMin", min(st[(kind, "e1count")]))
+        m("traceTAPerK", f"{10 * max(st[('trace', 'stale_exec:a_stored')]):.0f}")
+        m("traceRatioMin", f"{min(c / max(d, 1e-9) for c, d in zip(st[('trace', 'reprompts:c_digest')], st[('trace', 'reprompts:d_digest_decision')])):.0f}")
+
     with open(os.path.join(GEN, "numbers.tex"), "w") as f:
         f.write("% generated by harness/make_paper_inputs.py; do not edit\n")
         for k, v in sorted(macros.items()):

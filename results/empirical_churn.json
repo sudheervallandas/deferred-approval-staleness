@@ -1,0 +1,3378 @@
+{
+ "window": {
+  "since_utc": "2025-12-01T00:00:00Z",
+  "until_utc_exclusive": "2026-12-01T00:00:00Z"
+ },
+ "window_hours": 8760.0,
+ "fetched_at_utc": "2026-12-27T04:34:56Z",
+ "method": "first-parent history of the default branch pinned at head_sha; a commit counts if it touches at least one policy file; arrival time = committer date (UTC)",
+ "simulated_rates_per_hour": [
+  0.01,
+  0.05,
+  0.2,
+  1.0
+ ],
+ "simulated_burst": {
+  "cluster_size": 3,
+  "mean_gap_minutes": 10
+ },
+ "pooled": {
+  "policy_commits": 348,
+  "min_mean_rate": 0.00034246575342465754,
+  "max_mean_rate": 0.01678082191780822,
+  "max_peak_1h": 15,
+  "max_peak_24h": 19,
+  "max_peak_30d_rate": 0.08472222222222223,
+  "frac_gap_le_1h": 0.36656891495601174,
+  "frac_gap_le_24h": 0.6480938416422287
+ },
+ "repos": [
+  {
+   "repo": "open-policy-agent/gatekeeper-library",
+   "short": "Gatekeeper library",
+   "language": "Rego (OPA Gatekeeper)",
+   "policy_file_rule": "library/, mutation/ and src/ templates, constraints and Rego; tests and suites excluded",
+   "head_sha": "f9bff731c1c2a9644a2819cb76005092c3450248",
+   "head_committed_at": "2026-11-17T19:48:16Z",
+   "first_parent_commits": 79,
+   "policy_commits": 3,
+   "bot_policy_commits": 0,
+   "merge_policy_commits": 0,
+   "first_policy_commit_utc": "2026-02-12T03:38:45Z",
+   "last_policy_commit_utc": "2026-02-13T00:03:14Z",
+   "mean_rate_per_hour": 0.00034246575342465754,
+   "active_days": 2,
+   "rate_on_active_days_per_hour": 0.0625,
+   "peak_1h": 1,
+   "peak_24h": 3,
+   "peak_7d": 3,
+   "peak_30d_rate_per_hour": 0.004166666666666667,
+   "interval_stats_reported": false,
+   "n_gaps": 2,
+   "gap_median_h": null,
+   "gap_p10_h": null,
+   "gap_p25_h": null,
+   "gap_mean_h": null,
+   "gap_cv": null,
+   "frac_gap_le_1h": null,
+   "frac_gap_le_4h": null,
+   "frac_gap_le_24h": null,
+   "episodes_10min": 3,
+   "episode_mean_size": 1.0,
+   "episode_max_size": 1,
+   "frac_commits_in_multi_episodes": 0.0,
+   "poisson_frac_gap_le_1h": 0.00034240711872213225,
+   "poisson_frac_gap_le_4h": 0.0013689251796440427,
+   "poisson_frac_gap_le_24h": 0.008185492989120857,
+   "median_policy_files_per_commit": 29,
+   "policy_commit_hours": [
+    1755.6458333333333,
+    1773.3983333333333,
+    1776.0538888888889
+   ],
+   "policy_commits_detail": [
+    {
+     "sha": "8b1bacd9d4980843f341e46da0b5ce7b6411c886",
+     "committed_at": "2026-02-13T00:03:14Z",
+     "author_login": "JaydipGabani",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "chore: Update PSS categorization for HostProcess and Host Probes/Lifecycle; \u2026 (#726)"
+    },
+    {
+     "sha": "44ebe8b51c0383b375406869106c13955219bcd9",
+     "committed_at": "2026-02-12T21:23:54Z",
+     "author_login": "sozercan",
+     "is_merge": false,
+     "policy_files": 59,
+     "subject": "pod security profiles (#715)"
+    },
+    {
+     "sha": "b21f2d1a5e0d2989a8dc3df8945aab2830dbde14",
+     "committed_at": "2026-02-12T03:38:45Z",
+     "author_login": "Copilot",
+     "is_merge": false,
+     "policy_files": 29,
+     "subject": "Add HostProcess and Host Probes/Lifecycle Hooks PSS policies (#717)"
+    }
+   ]
+  },
+  {
+   "repo": "kyverno/policies",
+   "short": "Kyverno policies",
+   "language": "Kyverno YAML / CEL",
+   "policy_file_rule": "policy YAML in policy folders; hidden test folders, test resources and package metadata excluded",
+   "head_sha": "39ad3cebdfcd9da4cd8129f36ae9b0f4016d5d27",
+   "head_committed_at": "2026-11-27T19:25:39Z",
+   "first_parent_commits": 112,
+   "policy_commits": 70,
+   "bot_policy_commits": 0,
+   "merge_policy_commits": 0,
+   "first_policy_commit_utc": "2025-12-01T09:21:17Z",
+   "last_policy_commit_utc": "2026-11-27T19:25:39Z",
+   "mean_rate_per_hour": 0.007990867579908675,
+   "active_days": 30,
+   "rate_on_active_days_per_hour": 0.09722222222222222,
+   "peak_1h": 15,
+   "peak_24h": 19,
+   "peak_7d": 36,
+   "peak_30d_rate_per_hour": 0.059722222222222225,
+   "interval_stats_reported": true,
+   "n_gaps": 69,
+   "gap_median_h": 0.8902777777777775,
+   "gap_p10_h": 0.0013333333334230703,
+   "gap_p25_h": 0.002500000000509317,
+   "gap_mean_h": 125.71119967793881,
+   "gap_cv": 2.661513951974404,
+   "frac_gap_le_1h": 0.5072463768115942,
+   "frac_gap_le_4h": 0.5652173913043478,
+   "frac_gap_le_24h": 0.6666666666666666,
+   "episodes_10min": 40,
+   "episode_mean_size": 1.75,
+   "episode_max_size": 15,
+   "frac_commits_in_multi_episodes": 0.5142857142857142,
+   "poisson_frac_gap_le_1h": 0.007959025469380654,
+   "poisson_frac_gap_le_4h": 0.03145803803872338,
+   "poisson_frac_gap_le_24h": 0.17451222250674214,
+   "median_policy_files_per_commit": 1.0,
+   "policy_commit_hours": [
+    9.354722222222222,
+    10.245,
+    41.75694444444444,
+    252.82638888888889,
+    345.8883333333333,
+    373.9688888888889,
+    397.91027777777776,
+    655.2072222222222,
+    662.0666666666667,
+    1763.2833333333333,
+    1764.9441666666667,
+    2016.4366666666667,
+    2268.297777777778,
+    2290.1675,
+    3103.3977777777777,
+    3104.172777777778,
+    3184.883611111111,
+    4087.251388888889,
+    5121.5280555555555,
+    5166.028611111111,
+    7252.405555555555,
+    7773.842777777778,
+    7781.149444444444,
+    7806.253611111111,
+    7806.272222222222,
+    7806.428055555555,
+    7807.116944444444,
+    7871.487777777777,
+    7872.085277777778,
+    7872.086666666667,
+    7872.087777777778,
+    7872.096111111111,
+    7872.097222222223,
+    7872.1525,
+    7872.206111111111,
+    7872.207222222222,
+    7872.208333333333,
+    7872.209444444445,
+    7914.9672222222225,
+    7914.968333333333,
+    7914.969722222222,
+    7914.972222222223,
+    7914.9736111111115,
+    7914.975,
+    7914.976388888889,
+    7914.978888888889,
+    7914.984722222222,
+    7914.986111111111,
+    7914.991388888889,
+    7914.9927777777775,
+    7914.994166666666,
+    7914.996666666667,
+    7914.997777777778,
+    7918.422222222222,
+    7918.567777777777,
+    7918.634722222222,
+    7919.665277777778,
+    8083.2508333333335,
+    8083.261666666666,
+    8083.263055555555,
+    8094.445277777778,
+    8095.708333333333,
+    8210.215,
+    8211.005555555555,
+    8561.5775,
+    8561.59638888889,
+    8576.241666666667,
+    8616.4775,
+    8667.921388888888,
+    8683.4275
+   ],
+   "policy_commits_detail": [
+    {
+     "sha": "39ad3cebdfcd9da4cd8129f36ae9b0f4016d5d27",
+     "committed_at": "2026-11-27T19:25:39Z",
+     "author_login": "Kevindua26",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "Add Istio ambient mode namespace ValidatingPolicy (#1747)"
+    },
+    {
+     "sha": "5d95c8000d8065cb87e1e2ff14985eecb776dc88",
+     "committed_at": "2026-11-27T03:55:17Z",
+     "author_login": "AdityaSinha0927",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "fix(best-practices-vpol): remaining fixes and tests for #1668 (#1766)"
+    },
+    {
+     "sha": "cbd2d6991976a512014d43817fa64d6c8b98a7d7",
+     "committed_at": "2026-11-25T00:28:39Z",
+     "author_login": "p-fruck",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix: restrict require-probes vpol to regular and sidecar containers - #1528 (#1760)"
+    },
+    {
+     "sha": "9a97008fe0a1affd01f5ea456a6a5b17790d0d5f",
+     "committed_at": "2026-11-23T08:14:30Z",
+     "author_login": "AdityaSinha0927",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(best-practices-vpol/restrict-service-external-ips): reject empty externalIPs list (#1757)"
+    },
+    {
+     "sha": "37428c8c5b6169ca3e6cb1c048e206998f19caad",
+     "committed_at": "2026-11-22T17:35:47Z",
+     "author_login": "karthikmanam",
+     "is_merge": false,
+     "policy_files": 4,
+     "subject": "fix(gpol): restore legacy triggers and exclusions in Namespace generating policies (#1755)"
+    },
+    {
+     "sha": "4d85c99b1f9fd851e515713d16e249d64d69e8ba",
+     "committed_at": "2026-11-22T17:34:39Z",
+     "author_login": "karthikmanam",
+     "is_merge": false,
+     "policy_files": 5,
+     "subject": "feat(linkerd-vpol): port Linkerd validation policies to ValidatingPolicy (#1756)"
+    },
+    {
+     "sha": "3a7e5e95cb2e19c91e928dbc232a5c182903fe53",
+     "committed_at": "2026-11-08T03:00:20Z",
+     "author_login": "mikutas",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(best-practices-vpol): make autogen work in require-probes (#1652)"
+    },
+    {
+     "sha": "aa2415b3094a77bc7278fc2d06f741ac55a502c3",
+     "committed_at": "2026-11-08T02:12:54Z",
+     "author_login": "JimBugwadia",
+     "is_merge": false,
+     "policy_files": 13,
+     "subject": "feat: add CEL generation, deletion, and image verification samples (#1712)"
+    },
+    {
+     "sha": "16957b00faccdec146dc85a6c62a6b27799ba912",
+     "committed_at": "2026-11-03T07:42:30Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "fix(pod-security-vpol/restricted): treat null container lists as empty in run-as policies (#1642)"
+    },
+    {
+     "sha": "4820a84fe48c79786486635cc117f5136dea5394",
+     "committed_at": "2026-11-03T06:26:43Z",
+     "author_login": "PragalvaXFREZ",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "feat(argo-vpol): add appproject-clusterresourceblacklist ValidatingPolicy (#1619)"
+    },
+    {
+     "sha": "9b15793a1694e2b7ddc4259bbe80ecd717ec54a5",
+     "committed_at": "2026-11-02T19:15:47Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(other-vpol/ensure-readonly-hostpath): tolerate containers without volumeMounts (#1639)"
+    },
+    {
+     "sha": "3c62b918c42b4a6c9b0efec4ae1da71b7f4f21b8",
+     "committed_at": "2026-11-02T19:15:42Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(flux-vpol): add verify-flux-sources and verify-git-repositories ValidatingPolicies (#1640)"
+    },
+    {
+     "sha": "09efdf4c2377c3f63cdf6e2d9c429fd6ba17b8c1",
+     "committed_at": "2026-11-02T19:15:03Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(best-practices-vpol/require-pod-requests-limits): skip ephemeral containers (#1641)"
+    },
+    {
+     "sha": "235f3ba4d5c87f5c645497ffb646248dc120600d",
+     "committed_at": "2026-10-26T23:39:55Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 7,
+     "subject": "feat: add fine-grained exceptions to best-practices policies (#1610)"
+    },
+    {
+     "sha": "54802b9d53a3bcfeb7290116bed71b1f827600c1",
+     "committed_at": "2026-10-26T22:38:05Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 8,
+     "subject": "feat(other-mpol): add scoped exceptions to defaulting and labeling mutations (#1614)"
+    },
+    {
+     "sha": "223a21deebeee071b44830d52780363987713942",
+     "committed_at": "2026-10-26T22:34:04Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 17,
+     "subject": "feat(other-mpol): add scoped exceptions to image and container injection mutations (#1613)"
+    },
+    {
+     "sha": "2f542da884b35be32cb79a519587a8b438f8cef3",
+     "committed_at": "2026-10-26T22:25:20Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 23,
+     "subject": "feat: add fine-grained exceptions to other ValidatingPolicies (#1588)"
+    },
+    {
+     "sha": "9fbfaba359ea5390c4a185797ea2a9d1f3369d85",
+     "committed_at": "2026-10-26T18:59:52Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "velero-mpol: resource-scoped exceptions for MutatingPolicy (#1612)"
+    },
+    {
+     "sha": "e3aa32a23f90f44a4f121c76a82b7b92b176674b",
+     "committed_at": "2026-10-26T18:59:48Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "psp-migration-mpol: resource-scoped exceptions for MutatingPolicy (#1611)"
+    },
+    {
+     "sha": "fa284ecfb4ba3a0d034f0cb4db9c58c3e4e46ed4",
+     "committed_at": "2026-10-26T18:59:39Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "linkerd-mpol: resource-scoped exceptions for MutatingPolicy (#1608)"
+    },
+    {
+     "sha": "74e325f7bd642d659c61aa17431e010723b98323",
+     "committed_at": "2026-10-26T18:59:34Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "kubecost-mpol: resource-scoped exceptions for MutatingPolicy (#1607)"
+    },
+    {
+     "sha": "c10b0687ce98d4382a83f0e91c84f8f7ae9a239e",
+     "committed_at": "2026-10-26T18:59:29Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "karpenter-mpol: resource-scoped exceptions for MutatingPolicy (#1606)"
+    },
+    {
+     "sha": "315a6c392fc48abf29a2c883af04fb4c3afde382",
+     "committed_at": "2026-10-26T18:59:10Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "psp-migration-mpol: test image and resource exceptions (#1602)"
+    },
+    {
+     "sha": "9098b82104ebd77d12775862d75d7d09fc652cbc",
+     "committed_at": "2026-10-26T18:59:05Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "argo-vpol: test allowed-value exception (#1601)"
+    },
+    {
+     "sha": "c01d3f508216ebee4603ba46e0e3a32a5b601100",
+     "committed_at": "2026-10-26T18:58:44Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "kubevirt-gpol: test scoped GeneratingPolicy exception (#1596)"
+    },
+    {
+     "sha": "febc7286daa9c100df24f988831c4609ed9399ff",
+     "committed_at": "2026-10-26T18:58:35Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "best-practices-gpol: partial-values exceptions for GeneratingPolicy (#1594)"
+    },
+    {
+     "sha": "8b34983d740f793c0f6df8a3281abdcd4682517c",
+     "committed_at": "2026-10-26T18:58:30Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "cleanup-dpol: explicit DELETE operation contracts (#1593)"
+    },
+    {
+     "sha": "606af8a26e602f0ce99076d57f3eb58514434ad6",
+     "committed_at": "2026-10-26T18:58:25Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 7,
+     "subject": "feat: add resource-scoped exception contracts (#1592)"
+    },
+    {
+     "sha": "c9f418af969f1bd24e865b438694ac48e29fa5d4",
+     "committed_at": "2026-10-26T18:58:20Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 55,
+     "subject": "feat: add fine-grained exception contracts (#1591)"
+    },
+    {
+     "sha": "aa4e10ea1513833e5d13ff4ebd0eab0b5194bbb7",
+     "committed_at": "2026-10-26T18:58:11Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 4,
+     "subject": "pod-security-vpol: partial-values exceptions for ValidatingPolicy (#1590)"
+    },
+    {
+     "sha": "141cc642875673c1fc1d85424335b7fa2d87de1a",
+     "committed_at": "2026-10-26T18:58:06Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 12,
+     "subject": "pod-security-vpol: partial-images-and-values exceptions for ValidatingPolicy (#1589)"
+    },
+    {
+     "sha": "52657e5223cf92cff0d24ce895ed6d3404f8825c",
+     "committed_at": "2026-10-26T18:58:02Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 8,
+     "subject": "feat: add fine-grained exceptions to best-practices ValidatingPolicies (#1587)"
+    },
+    {
+     "sha": "879f0814edec2bdf43b6940f9c5c0c1635c85e6a",
+     "committed_at": "2026-10-25T00:12:34Z",
+     "author_login": "ANAMASGARD",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(vpol): preserve memory request-limit parity (#1573)"
+    },
+    {
+     "sha": "0a3ef57d5b2bba6c0c5e4d88863c84dcbe649894",
+     "committed_at": "2026-10-25T00:12:30Z",
+     "author_login": "ANAMASGARD",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(vpol): preserve empty node label parity (#1576)"
+    },
+    {
+     "sha": "ca8127b332f4a74f0678d6f022c21890489dec12",
+     "committed_at": "2026-10-25T00:12:26Z",
+     "author_login": "PragalvaXFREZ",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "feat(argo-vpol): add applicationset-name-matches-project ValidatingPolicy (#1579)"
+    },
+    {
+     "sha": "d2ac2b5f24ca3e36b556a3b69a6f3ee918455ff4",
+     "committed_at": "2026-10-25T00:12:22Z",
+     "author_login": "PragalvaXFREZ",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "feat(argo-vpol): add application-prevent-updates-project ValidatingPolicy (#1618)"
+    },
+    {
+     "sha": "a279140e038c925ba654a0ea0fce3d8b7f774fca",
+     "committed_at": "2026-10-25T00:09:09Z",
+     "author_login": "PragalvaXFREZ",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "feat(argo-gpol): add argo-cluster-generation-from-rancher-capi GeneratingPolicy (#1620)"
+    },
+    {
+     "sha": "6261e907fc5081822b78742f61ca9f88e988abfb",
+     "committed_at": "2026-10-25T00:05:50Z",
+     "author_login": "ANAMASGARD",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(mpol): handle empty ownerReferences in add-ttl-jobs (#1572)"
+    },
+    {
+     "sha": "985699559d7c38d6fffb270378ce76b37c17fe09",
+     "committed_at": "2026-10-25T00:05:46Z",
+     "author_login": "ANAMASGARD",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(vpol): reject keyless control-plane tolerations (#1574)"
+    },
+    {
+     "sha": "9eb6ccfa3d819e0a8e95ed72aa817330f348a94e",
+     "committed_at": "2026-10-25T00:05:16Z",
+     "author_login": "ANAMASGARD",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(vpol): enforce forbid-cpu-limits policy (#1570)"
+    },
+    {
+     "sha": "5dbd9393b5409d90ccbb9b6546b4211b62a5161f",
+     "committed_at": "2026-10-25T00:05:12Z",
+     "author_login": "ANAMASGARD",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(vpol): handle digest image repositories (#1575)"
+    },
+    {
+     "sha": "5db87bce8d3bfea58d6dc63ea8caa72df6af3b91",
+     "committed_at": "2026-10-25T00:05:07Z",
+     "author_login": "PragalvaXFREZ",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "feat(argo-vpol): add application-field-validation ValidatingPolicy (#1617)"
+    },
+    {
+     "sha": "212d1b259514c37e44d4c05f0f54066f29f1d04b",
+     "committed_at": "2026-10-24T23:29:16Z",
+     "author_login": "MaxRink",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix: avoid unsupported label map string conversion (#1615)"
+    },
+    {
+     "sha": "c2e3f5eb0b787a47c509ab8f02620fabf4f4510e",
+     "committed_at": "2026-10-22T07:07:01Z",
+     "author_login": "Suhani95",
+     "is_merge": false,
+     "policy_files": 4,
+     "subject": "fix(pss): align policies with PSA restricted behavior (#1563)"
+    },
+    {
+     "sha": "0fc540ea435ba76ed1277c5c68a58d69a4f42fc0",
+     "committed_at": "2026-10-22T06:25:41Z",
+     "author_login": "Suhani95",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(pss): add AppArmor and host probe Baseline ValidatingPolicies (#1565)"
+    },
+    {
+     "sha": "7ae19fb0db7630601d7adeb27ef0c7029ced139f",
+     "committed_at": "2026-10-22T06:16:20Z",
+     "author_login": "Suhani95",
+     "is_merge": false,
+     "policy_files": 4,
+     "subject": "fix(pss): relax VPol policies for user namespace Pods as PSS v1.35 does (#1569)"
+    },
+    {
+     "sha": "ffa97d61ae3a377a3e763ac3c6fc6c8b26e4fb89",
+     "committed_at": "2026-10-22T06:15:13Z",
+     "author_login": "Suhani95",
+     "is_merge": false,
+     "policy_files": 5,
+     "subject": "fix(pss): refresh VPol allow-lists and add PSA Windows exemptions (#1564)"
+    },
+    {
+     "sha": "c3b5baab77b7675c4cf81a1bb0e25707bbbf1c42",
+     "committed_at": "2026-10-21T05:08:58Z",
+     "author_login": "JimBugwadia",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(allowed-base-images): fetch metadata once per container and make chainsaw test admission-only (#1628)"
+    },
+    {
+     "sha": "e84fb6513c8d5488646012e459b46425cd8d8044",
+     "committed_at": "2026-10-20T21:50:34Z",
+     "author_login": "JimBugwadia",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix: harden cherry-pick workflows against script injection (#1627)"
+    },
+    {
+     "sha": "36340047222cf73e8ef2766adeaff46f2aad2362",
+     "committed_at": "2026-09-29T04:24:20Z",
+     "author_login": "JimBugwadia",
+     "is_merge": false,
+     "policy_files": 406,
+     "subject": "Remove legacy policy samples and retain CEL-based policies (#1544)"
+    },
+    {
+     "sha": "ef9843f08d25b3555fe69616f8612c9f915af5d4",
+     "committed_at": "2026-07-04T06:01:43Z",
+     "author_login": "karthikmanam",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "Add Job timeout enforcement policy (#1249)"
+    },
+    {
+     "sha": "29fb076a98029dc17c94169e715e52dd3cf5b4e7",
+     "committed_at": "2026-07-02T09:31:41Z",
+     "author_login": "harinandhreddy0411",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix: correct CEL evaluation for strict seccomp inheritance (#1496)"
+    },
+    {
+     "sha": "76be98a25d49ae01278a94ecde8f50f9e08577ef",
+     "committed_at": "2026-05-20T07:15:05Z",
+     "author_login": "naseyro",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "Convert Old SLSA provenance ClusterPolicy to IVPOL (#1487)"
+    },
+    {
+     "sha": "cf34f623fb2acf36ce9aa91c9b81b4a806816235",
+     "committed_at": "2026-04-12T16:53:01Z",
+     "author_login": "naseyro",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "Convert old argo-cel clusterpolicy to validating policy (#1468)"
+    },
+    {
+     "sha": "f6fd3925beb539b8d91d3a9017b8687a63e840e1",
+     "committed_at": "2026-04-09T08:10:22Z",
+     "author_login": "realshuting",
+     "is_merge": false,
+     "policy_files": 5,
+     "subject": "fix: normalize CoCo policy tags to Confidential Computing (#1477)"
+    },
+    {
+     "sha": "a403dc54b3f9ff853b98dbb7c761481bc7ae2324",
+     "committed_at": "2026-04-09T07:23:52Z",
+     "author_login": "realshuting",
+     "is_merge": false,
+     "policy_files": 6,
+     "subject": "feat: add CoCo policies (#1474)"
+    },
+    {
+     "sha": "b9c4317ce02256dc66118e08bb3e9345e7bfce5c",
+     "committed_at": "2026-03-06T10:10:03Z",
+     "author_login": "aerosouund",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "remove the stripRegistry variable which would not compile and does not get used in the policy (#1445)"
+    },
+    {
+     "sha": "18acae8e0cf7e8562a3532fd7bb9fc9e394de1e6",
+     "committed_at": "2026-03-05T12:17:52Z",
+     "author_login": "fjogeleit",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix: replace unaccessible image (#1444)"
+    },
+    {
+     "sha": "84554b621474154b82f60fea78954b5ee5e359ec",
+     "committed_at": "2026-02-23T00:26:12Z",
+     "author_login": "Mohdcode",
+     "is_merge": false,
+     "policy_files": 9,
+     "subject": "Best practices vpol (#1292)"
+    },
+    {
+     "sha": "702a9bb2dfbc4aa54074e3764f62730ddcdc9754",
+     "committed_at": "2026-02-12T12:56:39Z",
+     "author_login": "realshuting",
+     "is_merge": false,
+     "policy_files": 6,
+     "subject": "feat: add vpol samples (#1433)"
+    },
+    {
+     "sha": "10a0ad1ea6ac54b70a489d1aa4b9665a6c1b93ff",
+     "committed_at": "2026-02-12T11:17:00Z",
+     "author_login": "realshuting",
+     "is_merge": false,
+     "policy_files": 3,
+     "subject": "feat: add more vpol samples (#1432)"
+    },
+    {
+     "sha": "43e5fb9af9f404a60b28c0a884c106647a14b25d",
+     "committed_at": "2025-12-28T14:04:00Z",
+     "author_login": "aerosouund",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix restrict node label test for validating policy (#1409)"
+    },
+    {
+     "sha": "36eec9ac0dc68627063182423d32b8e4035150bf",
+     "committed_at": "2025-12-28T07:12:26Z",
+     "author_login": "aerosouund",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix flakey node label and container restriction test (#1408)"
+    },
+    {
+     "sha": "c860cdd1ea7f8a8e4d0f28893eb39e871fdc4075",
+     "committed_at": "2025-12-17T13:54:37Z",
+     "author_login": "MariamFahmy98",
+     "is_merge": false,
+     "policy_files": 17,
+     "subject": "chore: fix indentation in vpols (#1405)"
+    },
+    {
+     "sha": "5fb89f5e661b5e4f3442eb54f5895cdc847097e5",
+     "committed_at": "2025-12-16T13:58:08Z",
+     "author_login": "MariamFahmy98",
+     "is_merge": false,
+     "policy_files": 3,
+     "subject": "chore: add new vpols (#1404)"
+    },
+    {
+     "sha": "aed6de7c2911a193592b66f112693e621c98e931",
+     "committed_at": "2025-12-15T09:53:18Z",
+     "author_login": "MariamFahmy98",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "chore: add new vpols (#1402)"
+    },
+    {
+     "sha": "0e48458ac71bedca6159c482d0f6f0f80018c9ba",
+     "committed_at": "2025-12-11T12:49:35Z",
+     "author_login": "MariamFahmy98",
+     "is_merge": false,
+     "policy_files": 3,
+     "subject": "chore: add new vpols (#1400)"
+    },
+    {
+     "sha": "90e20d1113609f063fafc60d4b8bf49eb72076ad",
+     "committed_at": "2025-12-02T17:45:25Z",
+     "author_login": "MariamFahmy98",
+     "is_merge": false,
+     "policy_files": 4,
+     "subject": "feat: add new vpols that match subresources (#1393)"
+    },
+    {
+     "sha": "57442ddfc0cb3eb76c29ec50a9aaac6701d00af2",
+     "committed_at": "2025-12-01T10:14:42Z",
+     "author_login": "realshuting",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix: double-quote format issue when redenring (#1390)"
+    },
+    {
+     "sha": "e8be7a56d0de7f9fc511432580f181ed3ad8c423",
+     "committed_at": "2025-12-01T09:21:17Z",
+     "author_login": "Mohdcode",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "add vpol dir to CI (#1389)"
+    }
+   ]
+  },
+  {
+   "repo": "aquasecurity/trivy-checks",
+   "short": "Trivy checks",
+   "language": "Rego (Trivy)",
+   "policy_file_rule": "Rego under checks/ and lib/; _test.rego and test folders excluded",
+   "head_sha": "671ed08f30d4300f972f136df7b2679f5952af85",
+   "head_committed_at": "2026-11-30T10:33:18Z",
+   "first_parent_commits": 77,
+   "policy_commits": 35,
+   "bot_policy_commits": 0,
+   "merge_policy_commits": 0,
+   "first_policy_commit_utc": "2025-12-05T06:24:42Z",
+   "last_policy_commit_utc": "2026-11-30T10:33:18Z",
+   "mean_rate_per_hour": 0.003995433789954338,
+   "active_days": 25,
+   "rate_on_active_days_per_hour": 0.058333333333333334,
+   "peak_1h": 4,
+   "peak_24h": 6,
+   "peak_7d": 7,
+   "peak_30d_rate_per_hour": 0.0125,
+   "interval_stats_reported": true,
+   "n_gaps": 34,
+   "gap_median_h": 80.60555555555538,
+   "gap_p10_h": 0.015416666666601488,
+   "gap_p25_h": 4.2442361111111495,
+   "gap_mean_h": 254.23950980392158,
+   "gap_cv": 1.6498941026601581,
+   "frac_gap_le_1h": 0.23529411764705882,
+   "frac_gap_le_4h": 0.2647058823529412,
+   "frac_gap_le_24h": 0.35294117647058826,
+   "episodes_10min": 28,
+   "episode_mean_size": 1.25,
+   "episode_max_size": 3,
+   "frac_commits_in_multi_episodes": 0.37142857142857144,
+   "poisson_frac_gap_le_1h": 0.003987462663938457,
+   "poisson_frac_gap_le_4h": 0.015854704852339085,
+   "poisson_frac_gap_le_24h": 0.09143642077548697,
+   "median_policy_files_per_commit": 1,
+   "policy_commit_hours": [
+    102.41166666666666,
+    197.97611111111112,
+    222.5011111111111,
+    222.50333333333333,
+    451.0563888888889,
+    1075.6880555555556,
+    1075.7005555555556,
+    1374.2783333333334,
+    1459.796111111111,
+    1531.1022222222223,
+    1541.3458333333333,
+    1553.9461111111111,
+    1596.1747222222223,
+    1643.8666666666666,
+    2201.2033333333334,
+    2391.4797222222223,
+    2391.5019444444442,
+    4424.016944444445,
+    4424.0216666666665,
+    4807.195277777778,
+    6102.549722222222,
+    6268.065833333333,
+    6658.962222222222,
+    6658.9655555555555,
+    6797.148055555555,
+    7565.564166666667,
+    7648.411388888889,
+    8239.556388888888,
+    8317.920277777777,
+    8335.583888888888,
+    8337.828333333333,
+    8337.864722222223,
+    8337.893333333333,
+    8338.065277777778,
+    8746.555
+   ],
+   "policy_commits_detail": [
+    {
+     "sha": "671ed08f30d4300f972f136df7b2679f5952af85",
+     "committed_at": "2026-11-30T10:33:18Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(azu-0009): skip unresolvable queue logging (#671)"
+    },
+    {
+     "sha": "6ad703c619de0b059655789263b55188a09b684b",
+     "committed_at": "2026-11-13T10:03:55Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 5,
+     "subject": "fix(aws): check TLS policies against explicit allowlists (#648)"
+    },
+    {
+     "sha": "e017cf20391ce1f793a127037a12abecd22f3606",
+     "committed_at": "2026-11-13T09:53:36Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(KSV-0004): require a non-empty capabilities.drop (#649)"
+    },
+    {
+     "sha": "240da08c4cfd877672c3396ff84d3f5f8c8f8b69",
+     "committed_at": "2026-11-13T09:51:53Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(ksv-0109): split assignments at the first delimiter (#659)"
+    },
+    {
+     "sha": "43f6df55002ed3ac1f25a8641e3652ffc1bae118",
+     "committed_at": "2026-11-13T09:49:42Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(ds-0001): resolve FROM only with global args (#661)"
+    },
+    {
+     "sha": "9d4220a848c1bc921edf6b9bf422b18565fbac58",
+     "committed_at": "2026-11-13T07:35:02Z",
+     "author_login": "clain23",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "fix(kubernetes): match apiGroups in KSV-0050 and KSV-0114 (#662)"
+    },
+    {
+     "sha": "a086997bdd09aa27b12ad6f4327b3a1a6fd6c62a",
+     "committed_at": "2026-11-12T13:55:13Z",
+     "author_login": "aneviaro",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "fix(aws): skip unresolvable encryption in AWS-0026 and AWS-0131 (#663)"
+    },
+    {
+     "sha": "e0152428dcf88d1958e97080cd5cc85265ae0000",
+     "committed_at": "2026-11-09T07:33:23Z",
+     "author_login": "harshrajdebug",
+     "is_merge": false,
+     "policy_files": 18,
+     "subject": "fix(cloud): report rules whose CIDRs together cover all IP addresses (#657)"
+    },
+    {
+     "sha": "80a592945fe732fd8f60819efc0ca98a49ee9d79",
+     "committed_at": "2026-10-15T16:24:41Z",
+     "author_login": "mattcarp12",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(kubernetes): allow missing rotate-certificates flag in KCV-0090 (#556)"
+    },
+    {
+     "sha": "ac85645895edcb66752315b3badbb9edb50f9f3b",
+     "committed_at": "2026-10-12T05:33:51Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "chore(deps): bump github.com/open-policy-agent/opa to v1.21.0 (#642)"
+    },
+    {
+     "sha": "3ae9f4cc196767047a2a1fdae2d24a82944dfd6b",
+     "committed_at": "2026-09-10T05:08:53Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "chore(deps): bump github.com/open-policy-agent/opa to v1.20.2 (#625)"
+    },
+    {
+     "sha": "6dac5dae671ae4e394de1a906cacb92b344d1a1a",
+     "committed_at": "2026-09-04T10:57:56Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(azure): recognize the Internet service tag in NSG rules (#614)"
+    },
+    {
+     "sha": "3fe9c9941c2f11fa8b9bfc6c0a2eade8f7facdac",
+     "committed_at": "2026-09-04T10:57:44Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(AZU-0074): report one finding per rule instead of one per port (#616)"
+    },
+    {
+     "sha": "6a061a1193139b643625cf4150273ebbc47a6914",
+     "committed_at": "2026-08-19T04:03:57Z",
+     "author_login": "chiliec",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(GCP-0039): allow TLS 1.3 (#594)"
+    },
+    {
+     "sha": "b7c080a77dbd01805bf01b187b9f9a7fb095eb16",
+     "committed_at": "2026-08-12T06:32:59Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(AZU-0026): allow TLS 1.3 (#591)"
+    },
+    {
+     "sha": "ce19a05406940646227cd65dbffeba4c17af38ae",
+     "committed_at": "2026-06-19T07:11:43Z",
+     "author_login": "Aakarsh133",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "feat(misconf): Adds CloudFront standard logging v2 support to AVD-AWS-0010 (#580)"
+    },
+    {
+     "sha": "d5eedd3c9062e3f49f1dbcd39c524d8f497760a7",
+     "committed_at": "2026-06-03T08:01:18Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "chore: mark GCP-0048 as deprecated (#548)"
+    },
+    {
+     "sha": "58ddb494f7f70ad4be39bec093cbdff42986d49c",
+     "committed_at": "2026-06-03T08:01:01Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 9,
+     "subject": "fix: rename controllermamager -> controllermanager (#565)"
+    },
+    {
+     "sha": "d7c9302130a9b7e614a5c5d32854f6a08b4bc52e",
+     "committed_at": "2026-03-10T15:30:07Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "fix(ds0014): check curl and wget usage per stage (#546)"
+    },
+    {
+     "sha": "bda8c4408e6b63cbce26985263ffac8cc845e2f2",
+     "committed_at": "2026-03-10T15:28:47Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "fix(gcp): check if bucket is managed (#543)"
+    },
+    {
+     "sha": "0f0deafb401fec894cedaf074da0cd6511d663a5",
+     "committed_at": "2026-03-02T17:12:12Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(GCP-0076): skip proxy subnetworks (#529)"
+    },
+    {
+     "sha": "a2cb1cce27aeed7c528a33e6545eef2e1ba1c599",
+     "committed_at": "2026-02-07T11:52:00Z",
+     "author_login": "mleblebici",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "chore: change azu-0059 to allow tls1_3 as minimum tls version (#526)"
+    },
+    {
+     "sha": "390c778f011dda76127fada1700886b5dc175f67",
+     "committed_at": "2026-02-05T12:10:29Z",
+     "author_login": "calvinbui",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "feat: update AVD-AWS-0013 protocol versions (#523)"
+    },
+    {
+     "sha": "0f6e5204b549264d9789b26206250e0786300874",
+     "committed_at": "2026-02-03T17:56:46Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "feat: treat TLS 1.3 as secure in AZU-0006 (#524)"
+    },
+    {
+     "sha": "6c25c88ba95836ac36dfa88323f1c144e1a3b237",
+     "committed_at": "2026-02-03T05:20:45Z",
+     "author_login": "zhaofeng0019",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(check/docker): fix copy check when there are options in copy (#525)"
+    },
+    {
+     "sha": "89ec8acb78196774b810d49d11d55729f652811f",
+     "committed_at": "2026-02-02T19:06:08Z",
+     "author_login": "zhaofeng0019",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(check/docker):support latest tag check for image like (#518)"
+    },
+    {
+     "sha": "6c9170dd115c3ebcca326b68a66c8fad3537a4b9",
+     "committed_at": "2026-01-30T19:47:46Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 547,
+     "subject": "fix: add long_id to aliases for compatibility with ignore rules (#522)"
+    },
+    {
+     "sha": "aa22daeaa52d03cc8b33566422c37c8930c4e14b",
+     "committed_at": "2026-01-27T06:16:42Z",
+     "author_login": "syedazeez337",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(checks): improve detection logic for AVD-KSV-0050 (#514)"
+    },
+    {
+     "sha": "1feee31316b04b94c145f3a80483edff031973f3",
+     "committed_at": "2026-01-14T19:42:02Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix: support ENCRYPTED_ONLY as valid SSL/TLS mode in AVD-GCP-0015 (#515)"
+    },
+    {
+     "sha": "25b3d969d1f64bf671ca680953aea0100a85b9da",
+     "committed_at": "2026-01-14T19:41:17Z",
+     "author_login": "Jojo134",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "feat: update apigateway security policy names for AWS-0005 (#516)"
+    },
+    {
+     "sha": "79d27547baf5b14407d99ff3d90a46b235ed96dd",
+     "committed_at": "2025-12-19T19:03:23Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 563,
+     "subject": "refactor!: migrate from AVDID to ID (#510)"
+    },
+    {
+     "sha": "de28f6b42c25e0dbc4530ffc8b31bfd4f4efab93",
+     "committed_at": "2025-12-10T06:30:12Z",
+     "author_login": "yagreut",
+     "is_merge": false,
+     "policy_files": 4,
+     "subject": "feat(misconf): Add Azure Network checks (#507)"
+    },
+    {
+     "sha": "817595f6b45d2cb6af41ef7cb6999263d5650786",
+     "committed_at": "2025-12-10T06:30:04Z",
+     "author_login": "yagreut",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "feat(misconf): Add azure compute check (#502)"
+    },
+    {
+     "sha": "8f7732d816b9c76ece117ca195b77fccab172f79",
+     "committed_at": "2025-12-09T05:58:34Z",
+     "author_login": "yagreut",
+     "is_merge": false,
+     "policy_files": 4,
+     "subject": "feat(misconf): Add AppService checks (#503)"
+    },
+    {
+     "sha": "260322005bf41c43d6d7f484e2c055f835310eed",
+     "committed_at": "2025-12-05T06:24:42Z",
+     "author_login": "nikpivkin",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat: update AVD-AZU-0011 to allow TLS1.3 (#511)"
+    }
+   ]
+  },
+  {
+   "repo": "Checkmarx/kics",
+   "short": "KICS queries",
+   "language": "Rego (KICS)",
+   "policy_file_rule": "query Rego and metadata under assets/queries/ and assets/libraries/; test folders excluded",
+   "head_sha": "39fc33be3b0873539b5ffedb45c12e74da96b7f4",
+   "head_committed_at": "2026-11-27T19:05:39Z",
+   "first_parent_commits": 172,
+   "policy_commits": 93,
+   "bot_policy_commits": 0,
+   "merge_policy_commits": 0,
+   "first_policy_commit_utc": "2025-12-03T17:24:15Z",
+   "last_policy_commit_utc": "2026-11-27T19:05:39Z",
+   "mean_rate_per_hour": 0.010616438356164383,
+   "active_days": 44,
+   "rate_on_active_days_per_hour": 0.08806818181818182,
+   "peak_1h": 7,
+   "peak_24h": 10,
+   "peak_7d": 30,
+   "peak_30d_rate_per_hour": 0.0625,
+   "interval_stats_reported": true,
+   "n_gaps": 92,
+   "gap_median_h": 2.62222222222222,
+   "gap_p10_h": 0.501388888889062,
+   "gap_p25_h": 0.6139583333333398,
+   "gap_mean_h": 93.67054347826085,
+   "gap_cv": 2.912631308223288,
+   "frac_gap_le_1h": 0.3695652173913043,
+   "frac_gap_le_4h": 0.5217391304347826,
+   "frac_gap_le_24h": 0.6521739130434783,
+   "episodes_10min": 86,
+   "episode_mean_size": 1.0813953488372092,
+   "episode_max_size": 5,
+   "frac_commits_in_multi_episodes": 0.11827956989247312,
+   "poisson_frac_gap_le_1h": 0.01056028287390487,
+   "poisson_frac_gap_le_4h": 0.04157671232574811,
+   "poisson_frac_gap_le_24h": 0.2249242562612226,
+   "median_policy_files_per_commit": 2,
+   "policy_commit_hours": [
+    65.40416666666667,
+    65.9925,
+    66.58638888888889,
+    87.68916666666667,
+    88.73777777777778,
+    89.34861111111111,
+    106.45694444444445,
+    107.01333333333334,
+    107.72,
+    108.32638888888889,
+    109.90583333333333,
+    112.02194444444444,
+    112.6686111111111,
+    113.28361111111111,
+    113.76277777777777,
+    201.85944444444445,
+    203.13944444444445,
+    203.6988888888889,
+    206.25805555555556,
+    207.22083333333333,
+    208.59472222222223,
+    209.39555555555555,
+    209.9297222222222,
+    226.81805555555556,
+    227.49972222222223,
+    228.15972222222223,
+    228.93055555555554,
+    230.35555555555555,
+    231.98527777777778,
+    232.5663888888889,
+    251.1963888888889,
+    251.76361111111112,
+    254.4488888888889,
+    256.0127777777778,
+    279.28805555555556,
+    281.2288888888889,
+    281.75888888888886,
+    346.34555555555556,
+    347.38305555555553,
+    683.1027777777778,
+    705.9438888888889,
+    706.5288888888889,
+    736.5280555555555,
+    737.0469444444444,
+    737.8161111111111,
+    899.1758333333333,
+    1048.2919444444444,
+    1048.9330555555555,
+    1066.0455555555557,
+    1115.721388888889,
+    1290.9880555555555,
+    1360.5705555555555,
+    1362.1805555555557,
+    1387.3333333333333,
+    1388.0591666666667,
+    1411.1594444444445,
+    1457.1616666666666,
+    1574.92,
+    1591.7711111111112,
+    1746.8783333333333,
+    1761.465,
+    1911.5827777777777,
+    2124.4327777777776,
+    2222.3463888888887,
+    2561.9169444444447,
+    3421.7805555555556,
+    5749.711944444444,
+    5749.718611111111,
+    5750.272777777778,
+    5750.28,
+    5750.291111111111,
+    5750.299444444445,
+    5750.324444444444,
+    5755.129166666667,
+    5755.146111111111,
+    5913.005,
+    5939.604722222222,
+    6250.175277777777,
+    6405.2875,
+    6566.731944444445,
+    6827.050555555556,
+    6969.451388888889,
+    7258.174722222222,
+    7310.681388888889,
+    7425.828055555556,
+    8078.075833333333,
+    8078.575277777778,
+    8078.888888888889,
+    8151.295277777778,
+    8658.000555555556,
+    8679.794444444444,
+    8679.856666666667,
+    8683.094166666666
+   ],
+   "policy_commits_detail": [
+    {
+     "sha": "39fc33be3b0873539b5ffedb45c12e74da96b7f4",
+     "committed_at": "2026-11-27T19:05:39Z",
+     "author_login": "cx-rafael-carolo",
+     "is_merge": false,
+     "policy_files": 3,
+     "subject": "fix(query): terraform aws network acl with unrestricted access to rdp/ssh (#8192)"
+    },
+    {
+     "sha": "b0b3fb8fc2dd6061afc793c4fc29bb263911b5f8",
+     "committed_at": "2026-11-27T15:51:24Z",
+     "author_login": "cx-carlos-mello",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): skip Aurora instances on RDS Multi-AZ Deployment Disabled (CloudFormation) (#8181)"
+    },
+    {
+     "sha": "2ec23d0435b3dd0a15806c4f52daa5960fedf9d4",
+     "committed_at": "2026-11-27T15:47:40Z",
+     "author_login": "cx-carlos-mello",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): clearer message on Azure Instance Using Basic Authentication (ARM) when OS is unknown (#8180)"
+    },
+    {
+     "sha": "452b4d01ecc0f012c6a0d8e63ecc1c8ec6a8c37d",
+     "committed_at": "2026-11-26T18:00:02Z",
+     "author_login": "cx-artur-ribeiro",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): detect string boolean values in Docker Compose \"Privileged Containers Enabled\" query  (#8208)"
+    },
+    {
+     "sha": "392983430fbe3fa5d08f4a9d639a2be5bad1e95f",
+     "committed_at": "2026-11-05T15:17:43Z",
+     "author_login": "cx-artur-ribeiro",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): add missing case on Response Code Missing query for OpenAPI (#8168)"
+    },
+    {
+     "sha": "d9c53b0146500e61a598516fa85f1a1f175e7798",
+     "committed_at": "2026-11-02T14:53:20Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): fixed FP on Response Code Missing query for OpenAPI (#8160)"
+    },
+    {
+     "sha": "0e7ea4f830bef00e6185ce9b412d7148cd8cc568",
+     "committed_at": "2026-11-02T14:34:31Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "fix query security_operations_empty_object_definition (#8159)"
+    },
+    {
+     "sha": "db792078627b1e99ca6bfcd87c9459ec2ac9bd1d",
+     "committed_at": "2026-11-02T14:04:33Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "fix(queries): fixed fp on terraform/aws network acl with unrestricted access to rdp/ssh queries (#8151)"
+    },
+    {
+     "sha": "438db3bf7bf1828a0ce9b6e30f973218c770c5f2",
+     "committed_at": "2026-10-06T09:49:41Z",
+     "author_login": "cx-artur-ribeiro",
+     "is_merge": false,
+     "policy_files": 24,
+     "subject": "fix(queries): correct mismatched expected/actual values across 22 queries (#8120)"
+    },
+    {
+     "sha": "8a0f0bbaf380c6f9110bfe9808311f49aac45cde",
+     "committed_at": "2026-10-01T14:40:53Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): improve \"last user is root\" dockerfile query coverage (#8123)"
+    },
+    {
+     "sha": "5dc9a0f48b60ab3e72fe8dc6d690e2da6b9a7e4a",
+     "committed_at": "2026-09-29T10:10:29Z",
+     "author_login": "cx-laura-rodrigues",
+     "is_merge": false,
+     "policy_files": 3,
+     "subject": "fix(queries): Rename query \"Not Using JSON In CMD And ENTRYPOINT Arguments\" to \"Not Using proper exec form In CMD And EN"
+    },
+    {
+     "sha": "5042ea26e08080246179799c69be24d9829a86aa",
+     "committed_at": "2026-09-17T09:27:05Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 49,
+     "subject": "fix(query): changed all dockerfile queries for case insensitive support of dockerfile commands (#8115)"
+    },
+    {
+     "sha": "cd467d15289298baf9005eae62411e42cb97d5a8",
+     "committed_at": "2026-09-11T11:03:02Z",
+     "author_login": "cx-artur-ribeiro",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "fix(validator): update queries validator for cwe and risk score fields (#8028)"
+    },
+    {
+     "sha": "fa915dda04498c3cf035caf8eac3abc5acb346cd",
+     "committed_at": "2026-08-31T14:43:55Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "changed wrong values on expected and actual value descriptions (#8105)"
+    },
+    {
+     "sha": "e96115f66ab47a2dd5eb3d59afe88f4c154c1fcd",
+     "committed_at": "2026-08-24T21:17:15Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): change to keyExpectedValue on ARM 'default_azure_storage_account_network_access_is_too_permissive' query (#8"
+    },
+    {
+     "sha": "b2ca954329816da3d7c5081761c60789cfbd2119",
+     "committed_at": "2026-08-18T10:10:31Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): Fix for Missing Backslash Support on Copy_With_More_Than_Two_Arguments_Not_Ending_With_Slash query (#8099)"
+    },
+    {
+     "sha": "1a7484c43857157257980283c357839ebaec1531",
+     "committed_at": "2026-08-05T11:36:17Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 4,
+     "subject": "feat(queries): new queries to check if synapse workspace managed virtual network is enabled (#8097)"
+    },
+    {
+     "sha": "9b443eaddf64334bdd4b74ddd2223823141ead26",
+     "committed_at": "2026-08-04T09:00:18Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): added missing case to \"Last User is Root\" Dockerfile query. (#8095)"
+    },
+    {
+     "sha": "cd0ab34101b423ac9a1354cacea58442e8f783a3",
+     "committed_at": "2026-07-28T19:08:46Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): fixed FP for website azure active directory disabled for arm (#8088)"
+    },
+    {
+     "sha": "a81eb0aeffa6626e92dd0c9e320d930cbca91c2c",
+     "committed_at": "2026-07-28T19:07:45Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): fixed FP for web app not using tls last version (#8091)"
+    },
+    {
+     "sha": "1104ec94b49cef1a15755bfa1016e58033fb304e",
+     "committed_at": "2026-07-28T14:19:28Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): fix FP on unpinned package version in pip install for dockerfile (#8090)"
+    },
+    {
+     "sha": "edb0c6eb2650766add69e3681ee2cd57f1346d84",
+     "committed_at": "2026-07-28T14:17:58Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): fixed FP for sql server database without auditing for arm (#8087)"
+    },
+    {
+     "sha": "599bc61a206ed3bdb1942d089a71f8875dbffb8d",
+     "committed_at": "2026-07-28T14:17:28Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "fix(queries): fixed FN on run/script block injection query for github/cicd (#8089)"
+    },
+    {
+     "sha": "082dcacc2e36803c7bb0e6cd4a547c445004d0d2",
+     "committed_at": "2026-07-28T14:16:48Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "updated query to support parameters (#8086)"
+    },
+    {
+     "sha": "1996d867ffca51259d0e56c21643b1ba4e524fef",
+     "committed_at": "2026-07-28T14:16:22Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): the \"Image Version Using Latest\" dockerfile query was not accounting for specific digest values (#8033)"
+    },
+    {
+     "sha": "423eb974c51d6c06c07c46bef0fc838489e06e53",
+     "committed_at": "2026-07-28T13:43:07Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "fix(query): updated \"SQL DB Instance With SSL Disabled\" Terraform query to handle 'require_ssl' field deprecation  (#802"
+    },
+    {
+     "sha": "be3be94a31108bd1720966562bb508e0b54a0f91",
+     "committed_at": "2026-07-28T13:42:43Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "fix(parser): fixed looping behavior triggered during dockerfile parsing  (#8085)"
+    },
+    {
+     "sha": "600c0469231bb5e1bf48975ea00866410607fd62",
+     "committed_at": "2026-04-22T13:46:50Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "fix(query): fix FP results on \"IAM policy allows for data exfiltration\" CloudFormation and Terraform queries (#8030)"
+    },
+    {
+     "sha": "f42f2ed47a99113b64784ba6480d6a4d8fe4880b",
+     "committed_at": "2026-03-17T17:55:01Z",
+     "author_login": "cx-artur-ribeiro",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "fix(query): fix EFS Volume With Disabled Transit Encryption queries for multiple volumes cases (#7947)"
+    },
+    {
+     "sha": "9b5e90ae2ce8e27005c87baa3ef09280277aff29",
+     "committed_at": "2026-03-03T14:20:47Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 7,
+     "subject": "fix(queries): better interpreter for gcp queries (#7912)"
+    },
+    {
+     "sha": "66cae93d6d518f3d069f5ac1ef24fc9914e54e78",
+     "committed_at": "2026-02-27T12:25:58Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 3,
+     "subject": "fix(query): add supports for Microsoft.Web/sites/config on Web App Not Using TLS Last Version for AzureResourceManager ("
+    },
+    {
+     "sha": "df755529b168ae67fc4a5dcddff1f6e0f953d730",
+     "committed_at": "2026-02-18T15:34:58Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implemented query that ensures that kubernetes web ui is disabled (field deprecated) (#7879)"
+    },
+    {
+     "sha": "8f46046119a9867a8ee28a4d6b4d2a3d30266211",
+     "committed_at": "2026-02-12T09:27:54Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implemented query that ensures that integrity monitoring for Shielded GKE Nodes is enabled (#7886)"
+    },
+    {
+     "sha": "e56c51a5d5c4a78a51a9ee720c081cdc2d4b351a",
+     "committed_at": "2026-02-11T18:52:42Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): fixed results to mention correct resource type in secret without expiration date query (#7954)"
+    },
+    {
+     "sha": "8d02dfddec8b37fb2092f1739878b91b169bb9b0",
+     "committed_at": "2026-02-05T07:46:16Z",
+     "author_login": "cx-artur-ribeiro",
+     "is_merge": false,
+     "policy_files": 29,
+     "subject": "fix(queries): fix policy evaluation when scanning Terraform plan vs HCL files - phase2 (#7927)"
+    },
+    {
+     "sha": "0d393c145336cc9a314fdbc5f8d3dbef0e4b4b2c",
+     "committed_at": "2026-02-04T14:55:12Z",
+     "author_login": "cx-artur-ribeiro",
+     "is_merge": false,
+     "policy_files": 8,
+     "subject": "fix(queries): fix policy evaluation when scanning Terraform plan vs HCL files (#7926)"
+    },
+    {
+     "sha": "80ea470c5b404269bbbb404365119d2a38ca294b",
+     "committed_at": "2026-01-30T17:09:42Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 5,
+     "subject": "fix(queries): fixed results on queries that had unhandled %s (#7950)"
+    },
+    {
+     "sha": "ab9331e1aa771892d65bd3df6d9d31ce99b5ada6",
+     "committed_at": "2026-01-28T19:09:34Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 12,
+     "subject": "feat(queries): implemented queries to check if managed identity is not enabled (#7863)"
+    },
+    {
+     "sha": "a511b6ff0ffa6ec74d16866a0d5c460b0c2a50e4",
+     "committed_at": "2026-01-27T20:03:33Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): directly covered the cases where vhd_containers is defined on the azurerm_virtual_machine_scale_set_resource"
+    },
+    {
+     "sha": "000abba3458165af3e66aba689b8e400e763ce48",
+     "committed_at": "2026-01-27T19:20:00Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implemented query that ensures that gke version management is automated using release channels (#7885)"
+    },
+    {
+     "sha": "b6f13315695aafda9ca84acdf4f5f7d2317ab9cc",
+     "committed_at": "2026-01-26T18:10:50Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Cluster Without Network Policy Support\" (#7907)"
+    },
+    {
+     "sha": "0d044d4cc1628c0b53ac16d6253e6d80404e39dd",
+     "committed_at": "2026-01-26T16:34:14Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 9,
+     "subject": "fix(query): added missing check for 'clone' field in \"google_sql_database_instance\" beta queries  (#7910)"
+    },
+    {
+     "sha": "f566c6834e1b37f0cc4c2bd432c0cfe2be39a591",
+     "committed_at": "2026-01-23T18:59:17Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implemented query that checks if alpha clusters are enabled for google kubernetes engine cluster (#7881)"
+    },
+    {
+     "sha": "f208bcce8ad6948e02e2c7f0689917dae04979ae",
+     "committed_at": "2026-01-16T11:43:17Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - AKS Without Audit Logs\" (#7883)"
+    },
+    {
+     "sha": "a3d61c30b6e4de238f83795a3022cc28cfad6689",
+     "committed_at": "2026-01-14T10:02:44Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 8,
+     "subject": "feat(queries): implemented queries that checks if the tls encryption version is set to '1.2' or higher for terrraform/az"
+    },
+    {
+     "sha": "2711a2543d88fca9ab9688833eeb10fc9350352a",
+     "committed_at": "2026-01-13T16:55:59Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Storage Account Without CMK\" (#7874)"
+    },
+    {
+     "sha": "7ce3a87e4f01317bb105f7961773cf1d92769030",
+     "committed_at": "2026-01-13T16:17:31Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Azure Container Registry With Broad Permissions\" (#7880)"
+    },
+    {
+     "sha": "c1c93dc181b84cec1f74778ceaa30122ae7d02f5",
+     "committed_at": "2026-01-07T11:10:33Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 14,
+     "subject": "feat(query): 6 new Beta queries and fixes for \"Azure Instance Using Basic Authentication\" - terraform/azure (#7868)"
+    },
+    {
+     "sha": "33f02c80295d408d8cdcda973b4233ab06bd9347",
+     "committed_at": "2025-12-31T17:48:58Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): fix regex to account for 'counted resources' for \"Security Group Not Used\" - Terraform/aws (#7903)"
+    },
+    {
+     "sha": "9cd68d998215f5517c547ff5e8cd8ebc0ccf897d",
+     "committed_at": "2025-12-31T17:02:49Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(query): missing \"parent\u2011child\" behavior handling for server-level auditing for \"SQL Server Database Without Auditing"
+    },
+    {
+     "sha": "dcf77402fa9a281e1dc730750a7f099aadc6d076",
+     "committed_at": "2025-12-31T16:31:41Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(engine): fixed parsing for tfplan files and update for \"Encryption On Managed Disk Disabled\" query (#7866)"
+    },
+    {
+     "sha": "15e1f893913c2b750462f29ba80f8db6bdaa4d4b",
+     "committed_at": "2025-12-30T10:31:44Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): new query that ensures that container instances are using private virtual networks for terraform/azure (#78"
+    },
+    {
+     "sha": "1ed3ed0a668fda28a93ce405280f33c32054810a",
+     "committed_at": "2025-12-30T09:56:38Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "chore(query): changed unconfigured to not configured on query name (#7924)"
+    },
+    {
+     "sha": "7ac508bafaa3b40c53b2f4e3d86ae15bf446c100",
+     "committed_at": "2025-12-29T11:06:10Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 33,
+     "subject": "fix(query): adding support for CloudFormation queries missing ingress/egress resources - Part 3 (#7760)"
+    },
+    {
+     "sha": "b2aafd85b13966244fd807fe8515ab0bdc9560f7",
+     "committed_at": "2025-12-15T11:22:59Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - SQL Database Without Data Encryption\" (#7858)"
+    },
+    {
+     "sha": "11964e14dc474709571a806eb4175d10a0774e91",
+     "committed_at": "2025-12-15T10:20:44Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - VM Without Managed Disk\" (#7856)"
+    },
+    {
+     "sha": "12a2ea9beb5cd619b09938a745de50b6fb27d954",
+     "committed_at": "2025-12-12T17:45:32Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implemented query Beta - Key Vault Purge Protection Is Enabled for terraform/azure and fixed remediation pr"
+    },
+    {
+     "sha": "c6cf7e6a7848fea3581699e8fcaa5463151597b1",
+     "committed_at": "2025-12-12T17:13:44Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": " feat(query): implements \"Beta - Recovery Services Vault With Public Network Access\" #7851 "
+    },
+    {
+     "sha": "854c0be76d12eb9fba1f4f8b3c0e7e82940fe944",
+     "committed_at": "2025-12-12T15:17:17Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Recovery Services Vault Without Immutability\" (#7850)"
+    },
+    {
+     "sha": "7b199da2fbea777e174e64dacb1e10a96b716cae",
+     "committed_at": "2025-12-11T16:00:46Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implemented query that checks if the use of user access administrator is not restricted for terraform/azure"
+    },
+    {
+     "sha": "c1d990bc4b42d0a70a31f6fc3a3f0f547964f4e6",
+     "committed_at": "2025-12-11T14:26:56Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Recovery Services Vault Without Soft Delete\" (#7849)"
+    },
+    {
+     "sha": "a4d4b6055f24f257608a60d4745b993038d7e931",
+     "committed_at": "2025-12-11T11:45:49Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Backup Vault Without Immutability\" (#7848) "
+    },
+    {
+     "sha": "37e914f1dc307250f7eaab8e1ea26cc69c6fdb16",
+     "committed_at": "2025-12-11T11:11:47Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Backup Vault Without Soft Delete\" (#7845)"
+    },
+    {
+     "sha": "7446b802819c01876626fa5ad0a75d6ac4aab4b0",
+     "committed_at": "2025-12-10T16:33:59Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implemented query to cover \"Ensure Legacy Networks Do Not Exist For Older Project\" for terraform/gcp (#7822"
+    },
+    {
+     "sha": "b69a602a031bd18b0660fd650fbe4348aa0fb8d3",
+     "committed_at": "2025-12-10T15:59:07Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Cloud Asset Inventory Disabled\" - Terraform/gcp (#7775)"
+    },
+    {
+     "sha": "edc39ede7fadc6a5e70348d3b46a90811229b9f6",
+     "committed_at": "2025-12-10T14:21:20Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Databricks Diagnostic Logging Unconfigured\" - Terraform/azure (#7769)"
+    },
+    {
+     "sha": "185fe4905ba90f7dd49cc20610de6fec4ed130db",
+     "committed_at": "2025-12-10T12:55:50Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Diagnostic Settings Without Appropriate Logging\" (#7794)"
+    },
+    {
+     "sha": "f65e3a64d6baf93577b3e5f42c7f282ab52edda0",
+     "committed_at": "2025-12-10T12:09:35Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Resource Without Diagnostic Settings\" (#7793)"
+    },
+    {
+     "sha": "209c7b2342d9a7fd4437b834c21e64291271f175",
+     "committed_at": "2025-12-10T11:29:59Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Logs And Alerts Missing Custom Role Changes\" - Terraform/gcp (#7772)"
+    },
+    {
+     "sha": "9edcab9a52fc13c91449d17dfeab5be62c9b4668",
+     "committed_at": "2025-12-10T10:49:05Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Logs And Alerts Missing Audit Configuration Changes\" (#7801)"
+    },
+    {
+     "sha": "92aba9448fe214c194402673c2454ae21d23b286",
+     "committed_at": "2025-12-09T17:55:47Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Logs And Alerts Missing Project Ownership Assignment And Changes\" (#7804)"
+    },
+    {
+     "sha": "42fc240f33515046354516654e08b218067779c1",
+     "committed_at": "2025-12-09T17:23:44Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): new query \"Beta - Databricks Workspace Without CMK\"  - Terraform/azure (#7770)"
+    },
+    {
+     "sha": "1adb776a35d21fbada130f990c075a6317d62fc8",
+     "committed_at": "2025-12-09T16:35:41Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Service Without Resource Logging\" (#7837)"
+    },
+    {
+     "sha": "19c5cf43197ff9121d8081f662050678db812930",
+     "committed_at": "2025-12-09T15:13:15Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Activity Log Alert For Service Health Not Configured\" (#7821)"
+    },
+    {
+     "sha": "751002a1a2d315f85b6ff9ee65af8e2bce5d9b42",
+     "committed_at": "2025-12-09T14:15:29Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Storage Account Without Delete Lock\" (#7836)"
+    },
+    {
+     "sha": "afdf6da39786664a976ce8e56fd34faa47f83426",
+     "committed_at": "2025-12-09T11:41:56Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Storage Account With Cross Tenant Replication Enabled\" (#7835)"
+    },
+    {
+     "sha": "5e1c9ee55869692c7599d516a0dfb6f810ab16f3",
+     "committed_at": "2025-12-09T11:08:22Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Containers Without Soft Delete\" (#7834)"
+    },
+    {
+     "sha": "f625abb0b9baac36813f8fb4fb892afd1e772594",
+     "committed_at": "2025-12-09T09:51:34Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": " feat(query): implements \"Beta - Storage Account With Shared Access Key\" (#7832)"
+    },
+    {
+     "sha": "359b4140c8f95476cf5c2c56346fc88303ff44ce",
+     "committed_at": "2025-12-05T17:45:46Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Blob Storage Without Soft Delete\" (#7831)"
+    },
+    {
+     "sha": "5922f80e651775af29f76f9c048513708d8bdbc1",
+     "committed_at": "2025-12-05T17:17:01Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Storage Account Using Unsafe SMB Channel Encryption\" (#7830)"
+    },
+    {
+     "sha": "8f704492944eed8f199788b9290177c5221f9ee7",
+     "committed_at": "2025-12-05T16:40:07Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Storage Account Not Using Latest SMB Protocol Version\""
+    },
+    {
+     "sha": "2a42e43d31efdf70b3d50318141a62415bb47533",
+     "committed_at": "2025-12-05T16:01:19Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - File Share Without Soft Delete\" (#7827)"
+    },
+    {
+     "sha": "970ac861c859d9bcbd24f16e8976064f0d3da55b",
+     "committed_at": "2025-12-05T13:54:21Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Activity Log Alert For Delete Public IP Address Rule Not Configured\" (#7815)"
+    },
+    {
+     "sha": "129db6500a7ef9e318e08d8d07e886a22f4e128e",
+     "committed_at": "2025-12-05T12:19:35Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Activity Log Alert For Create or Update Public IP Address Rule Not Configured\" (#7819)"
+    },
+    {
+     "sha": "0719fd9fbd73c1c189fd15ad9ec7a9f60682dcb3",
+     "committed_at": "2025-12-05T11:43:12Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Activity Log Alert For Delete SQL Server Firewall Rule Not Configured\" (#7814)"
+    },
+    {
+     "sha": "63024f5ec0579778b154acef4fb6348679ed8c5f",
+     "committed_at": "2025-12-05T11:00:48Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Activity Log Alert For Create or Update SQL Server Firewall Rule Not Configured\" (#7813)"
+    },
+    {
+     "sha": "fae761db0f1875e8f24e27200af119eeaac899d1",
+     "committed_at": "2025-12-05T10:27:25Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Activity Log Alert For Delete Security Solution Not Configured\" (#7812)"
+    },
+    {
+     "sha": "554a09702a1302646c85ab94b4e3106aa5835ea3",
+     "committed_at": "2025-12-04T17:20:55Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Activity Log Alert For Create or Update Security Solution Not Configured\" (#7811)"
+    },
+    {
+     "sha": "ef7bd22a18b28cc097280bc9047c240cc1dfe4d0",
+     "committed_at": "2025-12-04T16:44:16Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Activity Log Alert For Delete Network Security Group Not Configured\" (#7810)"
+    },
+    {
+     "sha": "cbec8409ee36b75a8b5b0460e376f88652768cb1",
+     "committed_at": "2025-12-04T15:41:21Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Activity Log Alert For Create Or Update Network Security Group Not Configured\" (#7808)"
+    },
+    {
+     "sha": "08d60b36a4911fe6c12f5a126326fcacbec556c3",
+     "committed_at": "2025-12-03T18:35:11Z",
+     "author_login": "cx-ricardo-jesus",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implemented 'ensure critical contacts is configured for organization' query for terraform/gcp (#7841)"
+    },
+    {
+     "sha": "8604bee0cddd781ebe27b6398d31e2a45aa1080e",
+     "committed_at": "2025-12-03T17:59:33Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Activity Log Alert For Delete Policy Assignment Not Configured\" (#7806)"
+    },
+    {
+     "sha": "640e4963a44768d5b46b81f7ac51e0a0fbf7a7a6",
+     "committed_at": "2025-12-03T17:24:15Z",
+     "author_login": "cx-andre-pereira",
+     "is_merge": false,
+     "policy_files": 2,
+     "subject": "feat(query): implements \"Beta - Activity Log Alert For Create Policy Assignment Not Configured\" (#7805)"
+    }
+   ]
+  },
+  {
+   "repo": "kubescape/regolibrary",
+   "short": "Kubescape regolibrary",
+   "language": "Rego (Kubescape)",
+   "policy_file_rule": "rules/, controls/ and frameworks/ Rego and JSON; test inputs and expected outputs excluded",
+   "head_sha": "9b570c3d6ab77c6ed90d6ec5614b29b150579321",
+   "head_committed_at": "2026-11-30T23:29:39Z",
+   "first_parent_commits": 194,
+   "policy_commits": 147,
+   "bot_policy_commits": 0,
+   "merge_policy_commits": 146,
+   "first_policy_commit_utc": "2025-12-25T11:27:46Z",
+   "last_policy_commit_utc": "2026-11-30T23:29:39Z",
+   "mean_rate_per_hour": 0.01678082191780822,
+   "active_days": 70,
+   "rate_on_active_days_per_hour": 0.0875,
+   "peak_1h": 6,
+   "peak_24h": 17,
+   "peak_7d": 33,
+   "peak_30d_rate_per_hour": 0.08472222222222223,
+   "interval_stats_reported": true,
+   "n_gaps": 146,
+   "gap_median_h": 8.229861111111404,
+   "gap_p10_h": 0.012499999999818101,
+   "gap_p25_h": 0.16534722222263554,
+   "gap_mean_h": 55.97281773211568,
+   "gap_cv": 2.7257755122209053,
+   "frac_gap_le_1h": 0.3287671232876712,
+   "frac_gap_le_4h": 0.4041095890410959,
+   "frac_gap_le_24h": 0.7054794520547946,
+   "episodes_10min": 110,
+   "episode_mean_size": 1.3363636363636364,
+   "episode_max_size": 5,
+   "frac_commits_in_multi_episodes": 0.3945578231292517,
+   "poisson_frac_gap_le_1h": 0.01664080820141245,
+   "poisson_frac_gap_le_4h": 0.06492008959462314,
+   "poisson_frac_gap_le_24h": 0.3315139337928664,
+   "median_policy_files_per_commit": 2,
+   "policy_commit_hours": [
+    587.4627777777778,
+    1231.2188888888888,
+    1260.2216666666666,
+    1263.4025,
+    1550.3877777777777,
+    1711.6491666666666,
+    3229.2336111111113,
+    3534.1052777777777,
+    3607.587777777778,
+    3607.6311111111113,
+    3629.3330555555553,
+    3702.258888888889,
+    3869.8866666666668,
+    3928.7947222222224,
+    4237.950277777778,
+    4238.063055555555,
+    4238.090833333334,
+    4244.661666666667,
+    4253.5825,
+    4263.811944444445,
+    4280.287222222222,
+    4280.76,
+    4422.765,
+    4484.925277777777,
+    4484.983055555555,
+    4552.299444444445,
+    4552.858333333334,
+    4552.870277777778,
+    4552.881388888889,
+    4552.888888888889,
+    4552.905833333333,
+    4554.344166666667,
+    4912.466111111111,
+    5289.558333333333,
+    5745.366388888889,
+    5817.5625,
+    5982.7675,
+    5991.531111111111,
+    6011.283055555556,
+    6034.280833333333,
+    6053.620833333333,
+    6128.913055555556,
+    6134.682222222223,
+    6153.589444444445,
+    6177.529444444444,
+    6177.638888888889,
+    6182.5575,
+    6245.673611111111,
+    6269.643888888889,
+    6270.033611111111,
+    6270.172777777778,
+    6276.516944444445,
+    6279.581388888889,
+    6302.27,
+    6307.980555555556,
+    6323.051388888889,
+    6415.020277777778,
+    6426.746388888889,
+    6426.964444444445,
+    6562.5775,
+    6629.739166666666,
+    6637.245277777778,
+    6749.905277777778,
+    6753.934444444444,
+    6773.950833333333,
+    6781.144166666667,
+    6972.8175,
+    6972.819444444444,
+    7116.461944444444,
+    7164.055,
+    7262.004444444445,
+    7262.234444444444,
+    7446.212222222222,
+    7576.149166666667,
+    7644.606111111111,
+    7763.0325,
+    7763.132777777778,
+    7790.324444444444,
+    7887.065555555556,
+    7906.556388888889,
+    7928.557777777778,
+    7928.5663888888885,
+    7928.570555555556,
+    7928.574722222223,
+    7929.535,
+    7950.451666666667,
+    8076.078055555556,
+    8083.774166666667,
+    8096.7025,
+    8166.383888888889,
+    8247.651666666667,
+    8267.614722222223,
+    8267.618611111111,
+    8272.013611111111,
+    8272.029722222222,
+    8286.777777777777,
+    8286.833611111111,
+    8287.171666666667,
+    8287.302222222223,
+    8287.312777777777,
+    8287.316388888888,
+    8293.531666666666,
+    8293.842777777778,
+    8293.850277777778,
+    8293.87638888889,
+    8293.889444444445,
+    8293.94611111111,
+    8295.286944444444,
+    8296.414722222222,
+    8310.999166666666,
+    8311.089722222223,
+    8311.094166666666,
+    8313.256111111112,
+    8313.259166666667,
+    8313.295277777777,
+    8313.528055555556,
+    8314.52861111111,
+    8314.790833333333,
+    8321.306111111111,
+    8321.309166666666,
+    8321.395277777778,
+    8321.543055555556,
+    8335.874444444444,
+    8431.476666666667,
+    8456.858888888888,
+    8462.29611111111,
+    8541.872222222222,
+    8564.479722222222,
+    8578.932222222222,
+    8580.469722222222,
+    8623.738611111112,
+    8623.799444444445,
+    8627.682777777778,
+    8633.1225,
+    8633.2325,
+    8646.904444444444,
+    8646.910277777777,
+    8650.213333333333,
+    8676.852222222222,
+    8679.007777777777,
+    8701.730277777779,
+    8701.752777777778,
+    8701.771944444445,
+    8721.769722222221,
+    8744.39388888889,
+    8744.836944444445,
+    8759.494166666667
+   ],
+   "policy_commits_detail": [
+    {
+     "sha": "9b570c3d6ab77c6ed90d6ec5614b29b150579321",
+     "committed_at": "2026-11-30T23:29:39Z",
+     "author_login": "harshitnub077",
+     "is_merge": false,
+     "policy_files": 1,
+     "subject": "fix(testrunner): only pass a rule the fixtures its match selects; fix C-0181 match"
+    },
+    {
+     "sha": "4d3793dc9e02f6f2e57edfbe5b7897c5990bc26a",
+     "committed_at": "2026-11-30T08:50:13Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #1000 from GTosetti/fix/c-0257-match-persistentvolumeclaim"
+    },
+    {
+     "sha": "8f1f3eb5a627611e082e9cb85dfab26819123a87",
+     "committed_at": "2026-11-30T08:23:38Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 3,
+     "subject": "Merge pull request #998 from sourya2704/kubelet-bool-flags"
+    },
+    {
+     "sha": "75248d4a7bf173427d151f88d8bb989be9c9ff24",
+     "committed_at": "2026-11-29T09:46:11Z",
+     "author_login": "slashben",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #854 from ANAMASGARD/fix/288-update-mitre-framework-controls"
+    },
+    {
+     "sha": "dd2e45810fbb1a150a813f75578955a4d2e90e1e",
+     "committed_at": "2026-11-28T13:46:19Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #995 from sourya2704/sa-credentials-false-spellings"
+    },
+    {
+     "sha": "54088645a7940ba88ad2fb8b2c677102099ff61a",
+     "committed_at": "2026-11-28T13:45:10Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #993 from sourya2704/etcd-cert-auth-false-spellings"
+    },
+    {
+     "sha": "c3dfa0af3c54a928890b1e161df84f5e4c04685d",
+     "committed_at": "2026-11-28T13:43:49Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 4,
+     "subject": "Merge pull request #988 from harshitnub077/fix/repeated-flag-conflicts"
+    },
+    {
+     "sha": "7c4ddba11a45c6c1739ce6c834b695c0c9ae93b6",
+     "committed_at": "2026-11-27T15:00:28Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #985 from sourya2704/c0212-kubernetes-endpointslice"
+    },
+    {
+     "sha": "5cd5f6c2d7578477921024dd244bc13294e1a8c7",
+     "committed_at": "2026-11-27T12:51:08Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #983 from sourya2704/c0055-seccomp-unconfined"
+    },
+    {
+     "sha": "d4e687ae032a18661e248a843d5023e204f02b86",
+     "committed_at": "2026-11-26T10:12:48Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #977 from sourya2704/bare-flags-etcd"
+    },
+    {
+     "sha": "84e6bf6f6ce89aa56d521497a7e5d6e97af63c46",
+     "committed_at": "2026-11-26T06:54:37Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #979 from sourya2704/bare-flag-kubelet-anonymous-auth"
+    },
+    {
+     "sha": "820c90bbf10ceb8835db3c6302db1e0f92450b4b",
+     "committed_at": "2026-11-26T06:54:16Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #976 from sourya2704/bare-flags-apiserver"
+    },
+    {
+     "sha": "ce622b83d1f1be56c6bcd0e6a15204284d1f8dfc",
+     "committed_at": "2026-11-25T17:13:57Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 7,
+     "subject": "Merge pull request #969 from sourya2704/docs-control-test-followup"
+    },
+    {
+     "sha": "01f2d965dae3b2ffc356617ec210ceb81ab5f5ea",
+     "committed_at": "2026-11-25T17:07:21Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #971 from ANAMASGARD/fix/c0030-job-pod-selector-labels"
+    },
+    {
+     "sha": "3ae18c88ed6afe1e5dfd0bf4b06ad583a71fe557",
+     "committed_at": "2026-11-25T11:40:58Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #965 from sourya2704/fix-c0030-match-expressions"
+    },
+    {
+     "sha": "d10b6e03d14eec9d964d8f30bf80f88efd3c1c91",
+     "committed_at": "2026-11-25T07:47:58Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 6,
+     "subject": "Merge pull request #967 from sourya2704/docs-control-test-fields"
+    },
+    {
+     "sha": "cf5dd7884daefbbb88596c02b0d6d9e192da051d",
+     "committed_at": "2026-11-25T07:44:19Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 11,
+     "subject": "Merge pull request #966 from sourya2704/windows-node-selector"
+    },
+    {
+     "sha": "21b1d62957496a6f70819940635ec40eb0bccf69",
+     "committed_at": "2026-11-23T12:28:11Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 4,
+     "subject": "Merge pull request #960 from VISHNU0906/fix/959-control-wording"
+    },
+    {
+     "sha": "96209a16d9fa851fbee89f3555458a069b158f30",
+     "committed_at": "2026-11-23T10:55:56Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 5,
+     "subject": "Merge pull request #958 from harshitnub077/fix/955-absent-field-review-paths"
+    },
+    {
+     "sha": "e98878e7a1a5a18583fa5f2242792f116ce78991",
+     "committed_at": "2026-11-22T20:28:47Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 6,
+     "subject": "Merge pull request #957 from Rucha0901/fix/c0293-c0298-metadata"
+    },
+    {
+     "sha": "a0bf4e7a00c124025688f4e8fef51860358f015b",
+     "committed_at": "2026-11-21T21:52:20Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 20,
+     "subject": "Merge pull request #954 from shellyco-code/feat/evidence-failed-paths"
+    },
+    {
+     "sha": "9cbcde16827e5e0d4f9d613bded6c0355fcd5457",
+     "committed_at": "2026-11-18T14:17:46Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #944 from kanywst/c-0001-registry-case"
+    },
+    {
+     "sha": "2117548d27a24e0821032c1a4b5e12c71809af56",
+     "committed_at": "2026-11-18T08:51:32Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #952 from mallyagirish/fix-linux-hardening-ephemeral-containers"
+    },
+    {
+     "sha": "0d19608e00739a7705f16e7fe94e4eb90995453a",
+     "committed_at": "2026-11-17T07:28:36Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #930 from itsvishalyadav/fix/c0078-registry-boundary"
+    },
+    {
+     "sha": "057f3afb01dfdb9b3b9ebe083d3f3b4deed5d520",
+     "committed_at": "2026-11-13T07:52:28Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #948 from itsvishalyadav/fix/rbac-pods-star-is-literal"
+    },
+    {
+     "sha": "b246f21487a1f8d4288d84222dbcbf5809f47e95",
+     "committed_at": "2026-11-12T17:32:35Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 3,
+     "subject": "Merge pull request #935 from itsvishalyadav/fix/deprecated-service-account-alias-c0014-c0034-c0307"
+    },
+    {
+     "sha": "08a1b591ba79e8fad79998236e52aab33460fd02",
+     "committed_at": "2026-11-12T17:23:43Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #933 from itsvishalyadav/fix/workload-roles-sa-subject-default-namespace"
+    },
+    {
+     "sha": "8d85636dc4f08f49d8f232c439b9949df9d21750",
+     "committed_at": "2026-11-12T17:18:33Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #942 from itsvishalyadav/fix/c0261-deprecated-service-account-alias"
+    },
+    {
+     "sha": "43a82265cd4f519a018c4c0e30bbf2e902f5afdf",
+     "committed_at": "2026-11-12T17:18:22Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #937 from itsvishalyadav/fix/workload-roles-filter-no-namespace"
+    },
+    {
+     "sha": "c65296655b7cfdb3b91f8f67b06183867d127cf7",
+     "committed_at": "2026-11-12T10:47:27Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 20,
+     "subject": "Merge pull request #926 from itsvishalyadav/fix/rolebinding-sa-subject-default-namespace"
+    },
+    {
+     "sha": "94f2f916a09ca569ebdb85714a19f69f3fa343ea",
+     "committed_at": "2026-11-12T10:31:43Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 3,
+     "subject": "Merge pull request #928 from itsvishalyadav/fix/capability-names-case-insensitive"
+    },
+    {
+     "sha": "d0fca29cf8f440f2bca1ec7440e4f1d5715bf614",
+     "committed_at": "2026-11-12T09:31:41Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #914 from itsvishalyadav/fix/c0057-capabilities-all"
+    },
+    {
+     "sha": "c1699745c39a9ddbc897dd1dadcba5544087679b",
+     "committed_at": "2026-11-12T09:17:43Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #916 from itsvishalyadav/fix/c0263-empty-tls-list"
+    },
+    {
+     "sha": "603bbca5220660ed672576c5e2120619310d8728",
+     "committed_at": "2026-11-12T09:15:33Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #920 from itsvishalyadav/fix/c0042-match-without-namespace"
+    },
+    {
+     "sha": "42a6a7329244aba588eedbc4f702daa540c3b53c",
+     "committed_at": "2026-11-12T09:15:22Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #924 from itsvishalyadav/fix/c0267-c0272-deprecated-serviceaccount"
+    },
+    {
+     "sha": "91b94e1a541e66a855870206f8d29cb1d96888d1",
+     "committed_at": "2026-11-12T07:05:39Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #918 from itsvishalyadav/fix/c0034-sa-without-namespace"
+    },
+    {
+     "sha": "106c161e5430ec728d5bc45a9eea1bc61b911f5e",
+     "committed_at": "2026-11-12T07:05:23Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #922 from itsvishalyadav/fix/c0267-c0272-manifests-without-namespace"
+    },
+    {
+     "sha": "ba3e48977cc0864c192e65588c823f5b793bf902",
+     "committed_at": "2026-11-12T06:59:57Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 3,
+     "subject": "Merge pull request #912 from VISHNU0906/fix/workload-mounted-init-containers"
+    },
+    {
+     "sha": "fa6a3205e0a2d30a56fad341b653740e1daebe6e",
+     "committed_at": "2026-11-11T16:24:53Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #906 from itsvishalyadav/fix/c0021-loadbalancer-hostname"
+    },
+    {
+     "sha": "0386f1b5966c3a059ba5fec5a76d61d19077bea2",
+     "committed_at": "2026-11-11T15:17:13Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 10,
+     "subject": "Merge pull request #910 from itsvishalyadav/fix/skip-windows-pods-linux-only-fields"
+    },
+    {
+     "sha": "22b36687fdc0f7a4c4841a746b71424ffe0886d7",
+     "committed_at": "2026-11-11T13:56:46Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #896 from VISHNU0906/fix/c0009-init-containers"
+    },
+    {
+     "sha": "066a554119d2079f290e60a3a983add79714dc50",
+     "committed_at": "2026-11-11T13:53:22Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #908 from itsvishalyadav/fix/c0042-service-selector-subset"
+    },
+    {
+     "sha": "ac6a5e356294ff4ee690ab5ee3a5242060821ff3",
+     "committed_at": "2026-11-11T13:52:35Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #902 from itsvishalyadav/fix/c0280-approval-patch-verb"
+    },
+    {
+     "sha": "d9725091ca0fe0bfd40c0779aecdcdec374fe73f",
+     "committed_at": "2026-11-11T13:51:01Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #898 from itsvishalyadav/fix/c0030-default-policytypes"
+    },
+    {
+     "sha": "7c5ed9c7b1df5c672d848414fb94ba6030a2e1a3",
+     "committed_at": "2026-11-11T13:50:34Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #904 from itsvishalyadav/fix/c0021-match-pod-template-labels"
+    },
+    {
+     "sha": "5898d41fd7cae79060b2a1e172d3936af21224f0",
+     "committed_at": "2026-11-11T13:31:54Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #900 from itsvishalyadav/fix/c0031-events-k8s-io-group"
+    },
+    {
+     "sha": "0ce6c9b344944cf6ac35ea38918653fb10d8b33c",
+     "committed_at": "2026-11-11T07:18:59Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 4,
+     "subject": "Merge pull request #889 from itsvishalyadav/fix/rbac-cluster-scoped-needs-clusterrolebinding"
+    },
+    {
+     "sha": "d159aaaf2b37e67f0f0870e84eb5f3c085ff0927",
+     "committed_at": "2026-11-11T07:18:46Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #891 from itsvishalyadav/fix/c0281-patch-deletecollection"
+    },
+    {
+     "sha": "986ed05eb36d2a5f90fd398695ae3694e3fbd1ca",
+     "committed_at": "2026-11-11T07:18:08Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #887 from itsvishalyadav/fix/c0016-skip-windows-pods"
+    },
+    {
+     "sha": "05204e5cf8f41303133785591094f8ad572543c3",
+     "committed_at": "2026-11-11T07:10:18Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #885 from itsvishalyadav/fix/c0261-match-one-subject"
+    },
+    {
+     "sha": "a167f441b8ca009bceac393e6e9efcc9dc11ff5e",
+     "committed_at": "2026-11-11T06:50:01Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #882 from VISHNU0906/fix/c0001-init-ephemeral-registries"
+    },
+    {
+     "sha": "97b2a03f065e7adebb9a5f1acfd6b9858885139a",
+     "committed_at": "2026-11-11T06:46:40Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #883 from VISHNU0906/fix/c0237-init-ephemeral-signature"
+    },
+    {
+     "sha": "cfb5e2242a14700927e7c699d0925e9e253f20f4",
+     "committed_at": "2026-11-10T16:01:47Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #881 from VISHNU0906/fix/credentials-paths-init-ephemeral"
+    },
+    {
+     "sha": "a1902ae2e2f4fe9f72983c982ec85153ba4f60d8",
+     "committed_at": "2026-11-10T16:00:49Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #880 from VISHNU0906/fix/windows-options-init-ephemeral"
+    },
+    {
+     "sha": "350e720a4fb3bf3327c6480f1f11b8ec68397164",
+     "committed_at": "2026-11-10T11:37:07Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #877 from VISHNU0906/fix/sudo-entrypoint-init-ephemeral"
+    },
+    {
+     "sha": "da74b85f037f940c60cff1ed8420bc1f093eda3c",
+     "committed_at": "2026-11-10T11:36:53Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #878 from VISHNU0906/fix/pull-policy-init-ephemeral"
+    },
+    {
+     "sha": "8981b55dd79e37d5250a6b675477189fd8657ac8",
+     "committed_at": "2026-11-09T15:39:06Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #876 from ANAMASGARD/fix/c0103-etcd-directory-ownership"
+    },
+    {
+     "sha": "702c87eb54106c57a54d3932eed0153255468efd",
+     "committed_at": "2026-11-06T06:23:02Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 4,
+     "subject": "Merge pull request #870 from Yash121l/feat/cosign-keyless-identities"
+    },
+    {
+     "sha": "21bb876f77eb3fcc61e1812d9634e66e525631d3",
+     "committed_at": "2026-11-03T08:42:09Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #874 from RaphaelFakhri/fix/old-k8s-registry-init-containers"
+    },
+    {
+     "sha": "ef060be781228942b209f6d573dc81447d6b160e",
+     "committed_at": "2026-11-02T19:46:27Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 14,
+     "subject": "Merge pull request #872 from Nakshatra480/feat/node-vulnerabilities-controls"
+    },
+    {
+     "sha": "582e4f919dc2abec5936d936ccfe84963658f75e",
+     "committed_at": "2026-11-02T12:04:41Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 4,
+     "subject": "Merge pull request #871 from jijo-OO7/fix/mount-security-options-review"
+    },
+    {
+     "sha": "bab783c37a3504283006f15efd82fb64b3bba76f",
+     "committed_at": "2026-10-28T06:27:06Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #869 from Yash121l/feat/cosign-rekor-url-input"
+    },
+    {
+     "sha": "99cb9852d74d934f6b2317a8a7afb9c4731b8d6c",
+     "committed_at": "2026-10-27T09:32:06Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #863 from mallyagirish/fix-seccomp-profile-init-ephemeral-containers"
+    },
+    {
+     "sha": "1f3572f637e20fa41803f657c6512b3364ef12e7",
+     "committed_at": "2026-10-27T08:34:29Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #859 from mallyagirish/fix-resources-requests-init-containers"
+    },
+    {
+     "sha": "324825588115cf8b74623ea4c60a68e8d026afe1",
+     "committed_at": "2026-10-27T08:34:14Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #861 from mallyagirish/fix-resources-limit-and-request-init-containers"
+    },
+    {
+     "sha": "35b88615122b65595be34d4d8f2d542ffe19895e",
+     "committed_at": "2026-10-27T08:33:59Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #865 from mallyagirish/fix-hostport-init-ephemeral-containers"
+    },
+    {
+     "sha": "36b067434718f8299a59a0a374e0fa4b65b37624",
+     "committed_at": "2026-10-27T08:33:28Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #867 from mallyagirish/fix-selinux-procmount-init-ephemeral-containers"
+    },
+    {
+     "sha": "ba8ffb1873235a282e4997832b84d9272bf7b369",
+     "committed_at": "2026-10-26T10:33:23Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #857 from ANAMASGARD/fix/856-init-container-resource-limits"
+    },
+    {
+     "sha": "43b484c906ecfec43140d3f0f97c942abac6bc46",
+     "committed_at": "2026-10-25T15:03:56Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #855 from protonnegativo/fix/c0078-init-containers"
+    },
+    {
+     "sha": "61cee05b48a0a1081feade871649f9fa0933e76e",
+     "committed_at": "2026-10-21T14:19:28Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #853 from Sarthak-Shreshtha01/fix/audit-policy-content-input"
+    },
+    {
+     "sha": "8cb62b283f36ca18a60054368a4915a5667a2aca",
+     "committed_at": "2026-10-20T11:07:58Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 10,
+     "subject": "Merge pull request #851 from Sarthak-Shreshtha01/fix/kubelet-sensor-failed-metadata"
+    },
+    {
+     "sha": "449a95fd0b08e7b0cd7fef9801796186630a657b",
+     "committed_at": "2026-10-20T11:01:57Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #850 from vanshika2720/fix/init-ephemeral-containers-privesc-netraw"
+    },
+    {
+     "sha": "01585762365e270a437e3cad490d80f21c2f968b",
+     "committed_at": "2026-10-15T12:36:22Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 6,
+     "subject": "Merge pull request #847 from vanshika2720/fix/rbac-wildcard-subresource-detection"
+    },
+    {
+     "sha": "5d5fd8fcc130c34b78f477a4a496ffb8b791d9c2",
+     "committed_at": "2026-10-12T16:08:57Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 7,
+     "subject": "Merge pull request #844 from Sarthak-Shreshtha01/docs/fix-dead-control-references"
+    },
+    {
+     "sha": "beb637599c628129ae674c98978bbfbb1db85044",
+     "committed_at": "2026-10-07T06:12:44Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #840 from timheyes/feat/ism-framework"
+    },
+    {
+     "sha": "e67b7d42a0d9c855b6617a53a56cd1f3f434e63e",
+     "committed_at": "2026-09-29T14:14:04Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #832 from nishantbkl3345-ship-it/feat/c0236-cosign-require-tlog-input"
+    },
+    {
+     "sha": "f01135a697e6f710c1797bd7cd0d2ea42ec98f9f",
+     "committed_at": "2026-09-29T14:00:16Z",
+     "author_login": "rotemamsa",
+     "is_merge": true,
+     "policy_files": 10,
+     "subject": "Merge pull request #833 from kubescape/revert-cel-rule-language-810"
+    },
+    {
+     "sha": "8afb71773eb2cbd46cc56bed299266670e91a0c8",
+     "committed_at": "2026-09-25T12:03:18Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #831 from kanywst/verify-image-signature-init-containers"
+    },
+    {
+     "sha": "915548d5c737d68e60c98077baf41be056a989a0",
+     "committed_at": "2026-09-23T12:27:43Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 6,
+     "subject": "Merge pull request #829 from kubescape/feat/cis-4.2.14-seccomp-default"
+    },
+    {
+     "sha": "6923c306f7ef069ca9f0054ec11455cb7a14776c",
+     "committed_at": "2026-09-17T12:49:10Z",
+     "author_login": "rotemamsa",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #823 from kubescape/fix/cis-1.12-section-numbering"
+    },
+    {
+     "sha": "68130eab93ceea935400b0f5564e4e789677031c",
+     "committed_at": "2026-09-17T12:49:03Z",
+     "author_login": "rotemamsa",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #824 from kubescape/fix/c-0183-rotate-server-cert-absent-gate"
+    },
+    {
+     "sha": "511c8e143ea2eef5d1611f2db5c67f844aa4dbad",
+     "committed_at": "2026-09-09T13:08:39Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #813 from kubescape/fix/c-0178-kubelet-iptables-absent-key"
+    },
+    {
+     "sha": "4b508413a799df935eb4b4a290738ffb9f5138d5",
+     "committed_at": "2026-09-09T05:57:03Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 10,
+     "subject": "Merge pull request #810 from Sanchit2662/cel-rulelanguage-single-rule-controls"
+    },
+    {
+     "sha": "9cca460072c280406aa9bb88e88d1caeeea6792c",
+     "committed_at": "2026-09-08T09:56:04Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #809 from jijo-OO7/fix/exposure-service-target-port-protocol"
+    },
+    {
+     "sha": "b5a54be48d8a6940eabf4c57a2ff8b1d3ccca546",
+     "committed_at": "2026-09-08T05:54:19Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #808 from jijo-OO7/feat/release-artifact-verification"
+    },
+    {
+     "sha": "41d12c98c478ad0e702a86be16a0297716b3bf18",
+     "committed_at": "2026-09-03T13:14:43Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 18,
+     "subject": "Merge pull request #761 from dakshhhhh16/agent/agent-runtime-hardening-controls"
+    },
+    {
+     "sha": "1ef6915da8313b9f6e2e403c42c987803c347a6e",
+     "committed_at": "2026-09-03T05:44:21Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #804 from ANAMASGARD/fix/802-envfrom-secretref"
+    },
+    {
+     "sha": "3e15b2f604ff39675b3c5025746548cbb32389ec",
+     "committed_at": "2026-08-31T10:34:39Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 3,
+     "subject": "Merge pull request #801 from kubescape/fix/c-0208-c-0142-missing-resource-identity"
+    },
+    {
+     "sha": "d7001578be7e574f7201d2b0baa9e387c502883c",
+     "committed_at": "2026-08-25T18:57:52Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #797 from manoj-1407/fix/credentials-in-env-var-init-ephemeral-containers"
+    },
+    {
+     "sha": "98169f17d019822406b78fde149c1bd582d79207",
+     "committed_at": "2026-08-25T18:44:47Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 3,
+     "subject": "Merge pull request #800 from ahauserv/fix/ccnp-namespace-selector"
+    },
+    {
+     "sha": "f9d1aa2638bebf49cb54349cd0a4ea127a1d7f3e",
+     "committed_at": "2026-08-25T07:01:13Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 4,
+     "subject": "Merge pull request #798 from dakshhhhh16/agent-sandbox-service-account-token"
+    },
+    {
+     "sha": "ce7ef32aef7a7d272016c3f0d1105c60d6b266fb",
+     "committed_at": "2026-08-21T11:03:05Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #796 from khuswant18/fix/pr-720-envfrom-secretref"
+    },
+    {
+     "sha": "2b4225d76cf87d845e5a44d138d698af102a35d9",
+     "committed_at": "2026-08-20T19:58:50Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 7,
+     "subject": "Merge pull request #794 from dolliecoder/feat/add-gcp-rego-rules"
+    },
+    {
+     "sha": "ec2f037136c34248c3be9fc697427bfdfaf170e0",
+     "committed_at": "2026-08-20T14:16:12Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 3,
+     "subject": "Merge pull request #795 from khuswant18/ephermal-init-containers"
+    },
+    {
+     "sha": "a12188c49147bb6ec379b42a4159d3d5852634b8",
+     "committed_at": "2026-08-19T15:34:53Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 5,
+     "subject": "Merge pull request #792 from khuswant18/feat/c-0306-non-existent-service-account"
+    },
+    {
+     "sha": "c6645e1ad74ccd869b90d2bf8759d328753a7334",
+     "committed_at": "2026-08-19T12:31:01Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 5,
+     "subject": "Merge pull request #791 from jijo-OO7/feat/add-image-digest-pinning-control"
+    },
+    {
+     "sha": "12fb6c115991c0707e375eb9d1145dd6de310794",
+     "committed_at": "2026-08-19T06:10:22Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 10,
+     "subject": "Merge pull request #787 from khuswant18/feat/agent-sandbox-resource-ceilings"
+    },
+    {
+     "sha": "a8a78f4974deb2c26d37bd121026756b666fb353",
+     "committed_at": "2026-08-19T06:02:01Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 5,
+     "subject": "Merge pull request #790 from khuswant18/feat/c-0305-no-rolling-update-strategy"
+    },
+    {
+     "sha": "121ce98e42ae4c2b4f17e6910622de2fe4235c50",
+     "committed_at": "2026-08-19T05:38:38Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 54,
+     "subject": "Merge pull request #754 from stephanproxy/fix/rke2-k3s-command-args-flags"
+    },
+    {
+     "sha": "7a95fd87d77ddc54374ed509d4abe569cfa90b28",
+     "committed_at": "2026-08-18T05:40:25Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 3,
+     "subject": "Merge pull request #788 from mohityadav8/feat/1825-allcontrols-regenerate"
+    },
+    {
+     "sha": "c2d36d3e8074fb55629b7a5af3e07b64f678fe63",
+     "committed_at": "2026-08-15T14:33:27Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #786 from AdeshDeshmukh/feat/env-value-regex-matching"
+    },
+    {
+     "sha": "9b21762fa5a707bc1302ada52a8d17612bc42c40",
+     "committed_at": "2026-08-15T09:38:20Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 4,
+     "subject": "Merge pull request #782 from AdeshDeshmukh/feat/dangling-gateway-backend"
+    },
+    {
+     "sha": "1e37cfb9fd7635c62eb6eba1f54d130423638dbd",
+     "committed_at": "2026-08-15T09:31:46Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 3,
+     "subject": "Merge pull request #778 from khuswant18/agent-sandbox-egress-policy"
+    },
+    {
+     "sha": "7a714012de4c4e5e23cce89882e1f495715cd9aa",
+     "committed_at": "2026-08-14T09:35:22Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 4,
+     "subject": "Merge pull request #780 from AdeshDeshmukh/feat/hpa-has-target"
+    },
+    {
+     "sha": "609d58647e822a449d6e0974f4c1337e57eed691",
+     "committed_at": "2026-08-13T14:40:56Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 7,
+     "subject": "Merge pull request #777 from AdeshDeshmukh/feat/dangling-reference-controls"
+    },
+    {
+     "sha": "52857c8ae22441e7c6a8fb2bf8a819bc8848a9bc",
+     "committed_at": "2026-08-13T08:54:47Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #776 from jijo-OO7/fix/credentials-env-value-reference"
+    },
+    {
+     "sha": "e0f965b4375032a2626dcb5e4c3b642ec4650371",
+     "committed_at": "2026-08-10T05:37:15Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 3,
+     "subject": "Merge pull request #768 from khuswant18/agent-runtime-isolation-class"
+    },
+    {
+     "sha": "4b6f3f05b32003ca7d78c7fa2328ad78546eb5c6",
+     "committed_at": "2026-08-09T10:16:51Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #770 from jijo-OO7/fix/control-0075-floating-image-tags"
+    },
+    {
+     "sha": "eb5d53fdd13ef7f2b9321d1628af9288f507c022",
+     "committed_at": "2026-08-08T11:16:59Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 7,
+     "subject": "Merge pull request #765 from aryanghai12/add-windows-securitycontext-rules"
+    },
+    {
+     "sha": "5f1c841816446c6ede3c2666471d94931a90939d",
+     "committed_at": "2026-08-07T15:31:52Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #767 from kubescape/fix/exposure-to-internet-via-gateway-api-eval-conflict"
+    },
+    {
+     "sha": "7d630c603a4c39c3a4e7904add6c1e7d2314d04d",
+     "committed_at": "2026-08-07T06:46:03Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #763 from jijo-OO7/fix/rule-credentials-in-env-var-pod-regression"
+    },
+    {
+     "sha": "f1e461452e816a05079c61cdb1770bfc4efde337",
+     "committed_at": "2026-07-31T09:33:45Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #753 from DevamShah/feat/sensitive-interfaces-ai-ml"
+    },
+    {
+     "sha": "51b0d6fb335da71315889fa21d044d942164f9f4",
+     "committed_at": "2026-07-28T09:21:59Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #758 from BardiaYaghmaie/fix/alert-any-hostpath-multi-mount"
+    },
+    {
+     "sha": "01f57decc4a771facfb7166f02af986ccb560203",
+     "committed_at": "2026-07-09T09:33:30Z",
+     "author_login": "slashben",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #756 from kubescape/fix/regal-unconditional-assignment-filter"
+    },
+    {
+     "sha": "f510624e92576bea7e6f2484ef8e5bba029158c4",
+     "committed_at": "2026-06-23T16:27:58Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #752 from harshitg927/fix/issue-2419-kubescape"
+    },
+    {
+     "sha": "47b5eb9b608e627c60a12153088d5512993f6fb9",
+     "committed_at": "2026-06-08T18:20:39Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 38,
+     "subject": "Merge pull request #738 from Mujib-Ahasan/opa-v0tov1-b1"
+    },
+    {
+     "sha": "217753639d6e2e1a3df8732bf7c8d55f5214e9e8",
+     "committed_at": "2026-06-08T16:54:21Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 44,
+     "subject": "Merge pull request #749 from Mujib-Ahasan/opa-v0tov1-b4"
+    },
+    {
+     "sha": "ad83ddfbbc4605fe7e105674a6248f50bf0b7de8",
+     "committed_at": "2026-06-08T16:53:20Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 32,
+     "subject": "Merge pull request #746 from Mujib-Ahasan/opa-v0tov1-b9"
+    },
+    {
+     "sha": "889545ce0a119197f395ba5ed4a5518579e678b0",
+     "committed_at": "2026-06-08T16:52:53Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 41,
+     "subject": "Merge pull request #745 from Mujib-Ahasan/opa-v0tov1-b8"
+    },
+    {
+     "sha": "ab35c50f217129da1f754fcfff5085f9b17a0f66",
+     "committed_at": "2026-06-08T16:52:13Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 48,
+     "subject": "Merge pull request #744 from Mujib-Ahasan/opa-v0tov1-b7"
+    },
+    {
+     "sha": "4b46ca53b9b56551199d2c4fd863ff127ea8f145",
+     "committed_at": "2026-06-08T16:51:30Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 38,
+     "subject": "Merge pull request #743 from Mujib-Ahasan/opa-v0tov1-b6"
+    },
+    {
+     "sha": "f1844cb95c8c1a033e6683405663362f8256aacd",
+     "committed_at": "2026-06-08T16:17:58Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 37,
+     "subject": "Merge pull request #742 from Mujib-Ahasan/opa-v0tov1-b5"
+    },
+    {
+     "sha": "e44cc25be9bad721c08ac782247188d195cf0d35",
+     "committed_at": "2026-06-05T20:58:59Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 91,
+     "subject": "Merge pull request #741 from Mujib-Ahasan/opa-v0tov1-b3"
+    },
+    {
+     "sha": "eff0647ce90cdeb3091c964e43f709a1baac994b",
+     "committed_at": "2026-06-05T20:55:31Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 32,
+     "subject": "Merge pull request #739 from Mujib-Ahasan/opa-v0tov1-b2"
+    },
+    {
+     "sha": "e026366b257132d8b3b769582d80472fb3954375",
+     "committed_at": "2026-06-03T06:45:54Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #716 from SAY-5/fix/c0066-eks-case-mismatch-1959"
+    },
+    {
+     "sha": "4b78af7cd0bca667431fe05a26720ae8f7f1d011",
+     "committed_at": "2026-05-28T08:45:36Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 5,
+     "subject": "Merge pull request #727 from GeneCodeSavvy/feat/mismatch-selectors"
+    },
+    {
+     "sha": "331d08b2421b73b14c63a6b0fb8d72180514ac06",
+     "committed_at": "2026-05-28T08:17:14Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 5,
+     "subject": "Merge pull request #725 from GeneCodeSavvy/feat/duplicate-env-var"
+    },
+    {
+     "sha": "3137463795f46a0d9b224d962b638454756715a4",
+     "committed_at": "2026-05-27T15:48:43Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 3,
+     "subject": "Merge pull request #735 from kubescape/fix/cis-5.7.4-exempt-kubernetes-default-namespace"
+    },
+    {
+     "sha": "d51d64ae8f40520fbf26add22ac6eb287a04bf3c",
+     "committed_at": "2026-05-27T05:34:57Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #736 from aclfe/gke-cis"
+    },
+    {
+     "sha": "30d3251709335a7e14a2fda7937899a41700f46d",
+     "committed_at": "2026-05-26T20:39:42Z",
+     "author_login": "slashben",
+     "is_merge": true,
+     "policy_files": 12,
+     "subject": "Merge pull request #728 from kubescape/fix/psa-rules-report-namespaces-not-webhooks"
+    },
+    {
+     "sha": "481f4013d4fb6df6696ec770194b8b91583f31d4",
+     "committed_at": "2026-05-26T14:05:27Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 3,
+     "subject": "Merge pull request #732 from Shreya2005-2005/fix/initcontainers-coverage-hostpath-docker-socket"
+    },
+    {
+     "sha": "efe412cbea275826666d5de6ce6491887d6f340e",
+     "committed_at": "2026-05-26T14:03:47Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 5,
+     "subject": "Merge pull request #724 from GeneCodeSavvy/feat/deprecated-servic-account"
+    },
+    {
+     "sha": "cb76a7ea6b3bafd765941cf07c9c91a05b53a10c",
+     "committed_at": "2026-05-26T13:57:01Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #734 from Sanchit2662/fix/c-0057-privileged-init-ephemeral-containers"
+    },
+    {
+     "sha": "66072e9b91babe5a0cfd2e9d4ad9eb00b2757c96",
+     "committed_at": "2026-05-13T16:47:41Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 10,
+     "subject": "Merge pull request #711 from bernardgut/feat/cilium-networkpolicy-c0030-c0054"
+    },
+    {
+     "sha": "3f3e14332d5620da31bea97b7374d041a5f973fc",
+     "committed_at": "2026-05-11T05:53:12Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #723 from yugal07/fix/c-0004-mixed-unit-comparator"
+    },
+    {
+     "sha": "b25794c92a61c605c09136b048531d10801be26e",
+     "committed_at": "2026-05-04T06:15:32Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #715 from kubescape/copilot/fix-false-positive-secret-path-detection"
+    },
+    {
+     "sha": "f820d599185789de7f71649f5dc0ceb9622247f9",
+     "committed_at": "2026-05-01T05:19:59Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 3,
+     "subject": "Merge pull request #692 from kubescape/copilot/fix-kubescape-linux-hardening"
+    },
+    {
+     "sha": "ff2384c91f1bda2de776cd6c8442ad6e61980528",
+     "committed_at": "2026-04-30T07:37:52Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 3,
+     "subject": "Merge pull request #721 from Random-Pikachu/update/5.11.1-control#654"
+    },
+    {
+     "sha": "af01bed4c80fa170a834cc86edf88ea81fce1984",
+     "committed_at": "2026-04-30T07:35:16Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 5,
+     "subject": "Merge pull request #719 from GeneCodeSavvy/feat/dangling-service"
+    },
+    {
+     "sha": "42574a9a3e3765ef3a9e83f83267dc7512fc8bc2",
+     "committed_at": "2026-04-27T06:06:19Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #717 from yugal07/fix/automount-service-account-pod-precedence"
+    },
+    {
+     "sha": "ba013fd31b3c44fd1014c8ae7c5184a2f76c58d8",
+     "committed_at": "2026-04-14T13:14:01Z",
+     "author_login": "slashben",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #714 from kubescape/copilot/fix-false-positive-aks-kms-encryption"
+    },
+    {
+     "sha": "f47cca8e6fccefdeac6a282abaae1d0f85909cea",
+     "committed_at": "2026-02-10T07:38:57Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #708 from kubescape/updates_pr-test"
+    },
+    {
+     "sha": "c825a3fb443b577ae3159855d7dd749c7b4d4075",
+     "committed_at": "2026-02-03T14:23:16Z",
+     "author_login": "slashben",
+     "is_merge": true,
+     "policy_files": 8,
+     "subject": "Merge pull request #702 from kubescape/feat/nginx-ingress-controller-eol"
+    },
+    {
+     "sha": "93e7ce3e8034a4e668fe56d61c8b6c54a53241a3",
+     "committed_at": "2026-01-22T15:24:09Z",
+     "author_login": "slashben",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #700 from kubescape/fix/workload-admin-roles-empty-alerts"
+    },
+    {
+     "sha": "ff05a8612d6c947cd4f7f72c14ebe4a95dca5dde",
+     "committed_at": "2026-01-22T12:13:18Z",
+     "author_login": "slashben",
+     "is_merge": true,
+     "policy_files": 13,
+     "subject": "Merge pull request #699 from kubescape/cis-update"
+    },
+    {
+     "sha": "cfc723e44e2762e4e2a637fad283b3e8c917c70e",
+     "committed_at": "2026-01-21T07:13:08Z",
+     "author_login": "matthyx",
+     "is_merge": true,
+     "policy_files": 1,
+     "subject": "Merge pull request #685 from isimluk/perf/wwar"
+    },
+    {
+     "sha": "504d43f816c17c777bef79c7d48d8609fff16bb8",
+     "committed_at": "2025-12-25T11:27:46Z",
+     "author_login": "slashben",
+     "is_merge": true,
+     "policy_files": 2,
+     "subject": "Merge pull request #696 from kubescape/fix-in-ingress-parsing-c256"
+    }
+   ]
+  }
+ ]
+}
