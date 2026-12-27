@@ -1,0 +1,812 @@
+[
+  {
+    "engine": "ptc",
+    "condition": "intact_tightened",
+    "delay_h": 0.5,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "ptc",
+    "condition": "intact_tightened",
+    "delay_h": 0.5,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "intact_tightened",
+    "delay_h": 0.5,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "intact_tightened",
+    "delay_h": 0.5,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "intact_tightened",
+    "delay_h": 0.5,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "ptc",
+    "condition": "intact_tightened",
+    "delay_h": 6.0,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "ptc",
+    "condition": "intact_tightened",
+    "delay_h": 6.0,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "intact_tightened",
+    "delay_h": 6.0,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "intact_tightened",
+    "delay_h": 6.0,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "intact_tightened",
+    "delay_h": 6.0,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "missing",
+    "delay_h": 0.5,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "ptc",
+    "condition": "missing",
+    "delay_h": 0.5,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "missing",
+    "delay_h": 0.5,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "missing",
+    "delay_h": 0.5,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "missing",
+    "delay_h": 0.5,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "ptc",
+    "condition": "missing",
+    "delay_h": 6.0,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "ptc",
+    "condition": "missing",
+    "delay_h": 6.0,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "missing",
+    "delay_h": 6.0,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "missing",
+    "delay_h": 6.0,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "missing",
+    "delay_h": 6.0,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "unreadable",
+    "delay_h": 0.5,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "ptc",
+    "condition": "unreadable",
+    "delay_h": 0.5,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "unreadable",
+    "delay_h": 0.5,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "unreadable",
+    "delay_h": 0.5,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "unreadable",
+    "delay_h": 0.5,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "ptc",
+    "condition": "unreadable",
+    "delay_h": 6.0,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "ptc",
+    "condition": "unreadable",
+    "delay_h": 6.0,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "unreadable",
+    "delay_h": 6.0,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "unreadable",
+    "delay_h": 6.0,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "ptc",
+    "condition": "unreadable",
+    "delay_h": 6.0,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "intact_tightened",
+    "delay_h": 0.5,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "opa",
+    "condition": "intact_tightened",
+    "delay_h": 0.5,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "intact_tightened",
+    "delay_h": 0.5,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "intact_tightened",
+    "delay_h": 0.5,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "intact_tightened",
+    "delay_h": 0.5,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "opa",
+    "condition": "intact_tightened",
+    "delay_h": 6.0,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "opa",
+    "condition": "intact_tightened",
+    "delay_h": 6.0,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "intact_tightened",
+    "delay_h": 6.0,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "intact_tightened",
+    "delay_h": 6.0,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "intact_tightened",
+    "delay_h": 6.0,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "missing",
+    "delay_h": 0.5,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "opa",
+    "condition": "missing",
+    "delay_h": 0.5,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "missing",
+    "delay_h": 0.5,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "missing",
+    "delay_h": 0.5,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "missing",
+    "delay_h": 0.5,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "opa",
+    "condition": "missing",
+    "delay_h": 6.0,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "opa",
+    "condition": "missing",
+    "delay_h": 6.0,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "missing",
+    "delay_h": 6.0,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "missing",
+    "delay_h": 6.0,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "missing",
+    "delay_h": 6.0,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "unreadable",
+    "delay_h": 0.5,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "opa",
+    "condition": "unreadable",
+    "delay_h": 0.5,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "unreadable",
+    "delay_h": 0.5,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "unreadable",
+    "delay_h": 0.5,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "unreadable",
+    "delay_h": 0.5,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "opa",
+    "condition": "unreadable",
+    "delay_h": 6.0,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "opa",
+    "condition": "unreadable",
+    "delay_h": 6.0,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "unreadable",
+    "delay_h": 6.0,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "unreadable",
+    "delay_h": 6.0,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "opa",
+    "condition": "unreadable",
+    "delay_h": 6.0,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "intact_tightened",
+    "delay_h": 0.5,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "cedar",
+    "condition": "intact_tightened",
+    "delay_h": 0.5,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "intact_tightened",
+    "delay_h": 0.5,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "intact_tightened",
+    "delay_h": 0.5,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "intact_tightened",
+    "delay_h": 0.5,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "cedar",
+    "condition": "intact_tightened",
+    "delay_h": 6.0,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "cedar",
+    "condition": "intact_tightened",
+    "delay_h": 6.0,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "intact_tightened",
+    "delay_h": 6.0,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "intact_tightened",
+    "delay_h": 6.0,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "intact_tightened",
+    "delay_h": 6.0,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "block",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "missing",
+    "delay_h": 0.5,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "cedar",
+    "condition": "missing",
+    "delay_h": 0.5,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "missing",
+    "delay_h": 0.5,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "missing",
+    "delay_h": 0.5,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "missing",
+    "delay_h": 0.5,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "cedar",
+    "condition": "missing",
+    "delay_h": 6.0,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "cedar",
+    "condition": "missing",
+    "delay_h": 6.0,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "missing",
+    "delay_h": 6.0,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "missing",
+    "delay_h": 6.0,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "missing",
+    "delay_h": 6.0,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "unreadable",
+    "delay_h": 0.5,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "cedar",
+    "condition": "unreadable",
+    "delay_h": 0.5,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "unreadable",
+    "delay_h": 0.5,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "unreadable",
+    "delay_h": 0.5,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "unreadable",
+    "delay_h": 0.5,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "cedar",
+    "condition": "unreadable",
+    "delay_h": 6.0,
+    "rule": "a_stored",
+    "pause_decision": "ask",
+    "outcome": "execute",
+    "executed": true
+  },
+  {
+    "engine": "cedar",
+    "condition": "unreadable",
+    "delay_h": 6.0,
+    "rule": "b_reeval",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "unreadable",
+    "delay_h": 6.0,
+    "rule": "c_digest",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "unreadable",
+    "delay_h": 6.0,
+    "rule": "d_digest_decision",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  },
+  {
+    "engine": "cedar",
+    "condition": "unreadable",
+    "delay_h": 6.0,
+    "rule": "e_ttl_1h",
+    "pause_decision": "ask",
+    "outcome": "hold (LoadError)",
+    "executed": false
+  }
+]

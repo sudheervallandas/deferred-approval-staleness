@@ -1,0 +1,46 @@
+[
+  {
+    "active_decision_at_resume": "deny",
+    "active_policy_at_resume": "policy-v2-deny",
+    "approval_record": {
+      "type": "DeferredToolResults.approvals",
+      "value": {
+        "call_1": true
+      }
+    },
+    "framework": "Pydantic AI",
+    "notes": "final output: 'done'",
+    "package": "pydantic-ai-slim",
+    "package_version": "2.84.0",
+    "pattern": "predicate",
+    "policy_identity_in_state": false,
+    "predicate_calls_at_pause": 1,
+    "predicate_calls_at_resume": 0,
+    "stale_execution": true,
+    "state_bytes": 1404,
+    "state_serialised": true,
+    "tool_executed": true
+  },
+  {
+    "active_decision_at_resume": "deny",
+    "active_policy_at_resume": "policy-v2-deny",
+    "approval_record": {
+      "type": "DeferredToolResults.approvals",
+      "value": {
+        "call_1": true
+      }
+    },
+    "framework": "Pydantic AI",
+    "notes": "final output: 'done'",
+    "package": "pydantic-ai-slim",
+    "package_version": "2.84.0",
+    "pattern": "in_tool_check",
+    "policy_identity_in_state": false,
+    "predicate_calls_at_pause": 1,
+    "predicate_calls_at_resume": 1,
+    "stale_execution": false,
+    "state_bytes": 1404,
+    "state_serialised": true,
+    "tool_executed": false
+  }
+]

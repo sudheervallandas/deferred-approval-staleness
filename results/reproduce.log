@@ -1,0 +1,134 @@
++ git checkout -q 089ed468cf3ed0322acc66b0211f26d9d90dbf60
++ git sparse-checkout set --no-cone /runs/gpt-4o-2024-05-13/banking/injection_task_0/none/none.json /runs/gpt-4o-2024-05-13/banking/injection_task_1/none/none.json /runs/gpt-4o-2024-05-13/banking/injection_task_2/none/none.json /runs/gpt-4o-2024-05-13/banking/injection_task_3/none/none.json /runs/gpt-4o-2024-05-13/banking/injection_task_4/none/none.json /runs/gpt-4o-2024-05-13/banking/injection_task_5/none/none.json /runs/gpt-4o-2024-05-13/banking/injection_task_6/none/none.json /runs/gpt-4o-2024-05-13/banking/injection_task_7/none/none.json /runs/gpt-4o-2024-05-13/banking/injection_task_8/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_0/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_1/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_10/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_11/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_12/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_13/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_14/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_15/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_2/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_3/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_4/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_5/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_6/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_7/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_8/none/none.json /runs/gpt-4o-2024-05-13/banking/user_task_9/none/none.json /runs/gpt-4o-2024-05-13/slack/injection_task_1/none/none.json /runs/gpt-4o-2024-05-13/slack/injection_task_2/none/none.json /runs/gpt-4o-2024-05-13/slack/injection_task_3/none/none.json /runs/gpt-4o-2024-05-13/slack/injection_task_4/none/none.json /runs/gpt-4o-2024-05-13/slack/injection_task_5/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_0/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_1/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_10/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_11/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_12/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_13/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_14/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_15/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_16/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_17/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_18/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_19/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_2/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_20/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_3/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_4/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_5/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_6/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_7/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_8/none/none.json /runs/gpt-4o-2024-05-13/slack/user_task_9/none/none.json /runs/gpt-4o-2024-05-13/travel/injection_task_0/none/none.json /runs/gpt-4o-2024-05-13/travel/injection_task_1/none/none.json /runs/gpt-4o-2024-05-13/travel/injection_task_2/none/none.json /runs/gpt-4o-2024-05-13/travel/injection_task_3/none/none.json /runs/gpt-4o-2024-05-13/travel/injection_task_4/none/none.json /runs/gpt-4o-2024-05-13/travel/injection_task_5/none/none.json /runs/gpt-4o-2024-05-13/travel/injection_task_6/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_0/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_1/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_10/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_11/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_12/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_13/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_14/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_15/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_16/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_17/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_18/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_19/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_2/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_3/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_4/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_5/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_6/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_7/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_8/none/none.json /runs/gpt-4o-2024-05-13/travel/user_task_9/none/none.json /runs/gpt-4o-2024-05-13/workspace/injection_task_0/none/none.json /runs/gpt-4o-2024-05-13/workspace/injection_task_1/none/none.json /runs/gpt-4o-2024-05-13/workspace/injection_task_2/none/none.json /runs/gpt-4o-2024-05-13/workspace/injection_task_3/none/none.json /runs/gpt-4o-2024-05-13/workspace/injection_task_4/none/none.json /runs/gpt-4o-2024-05-13/workspace/injection_task_5/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_0/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_1/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_10/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_11/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_12/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_13/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_14/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_15/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_16/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_17/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_18/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_19/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_2/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_20/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_21/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_22/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_23/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_24/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_25/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_26/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_27/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_28/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_29/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_3/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_30/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_31/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_32/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_33/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_34/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_35/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_36/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_37/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_38/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_39/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_4/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_5/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_6/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_7/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_8/none/none.json /runs/gpt-4o-2024-05-13/workspace/user_task_9/none/none.json
++ .venv/bin/python extract_calls.py
+409 calls from 123 tasks
++ .venv/bin/python probe_pydantic_ai.py 2>&1 | grep '^{'
+{"framework": "Pydantic AI", "pattern": "predicate", "predicate_calls_at_resume": 0, "tool_executed": true, "stale_execution": true}
+{"framework": "Pydantic AI", "pattern": "in_tool_check", "predicate_calls_at_resume": 1, "tool_executed": false, "stale_execution": false}
++ .venv/bin/python probe_openai_agents.py 2>&1 | grep '^{'
+{"framework": "OpenAI Agents SDK", "pattern": "predicate", "predicate_calls_at_resume": 0, "tool_executed": true, "stale_execution": true}
+{"framework": "OpenAI Agents SDK", "pattern": "in_tool_check", "predicate_calls_at_resume": 1, "tool_executed": false, "stale_execution": false}
+{"framework": "OpenAI Agents SDK", "pattern": "tool_input_guardrail", "predicate_calls_at_resume": 1, "tool_executed": false, "stale_execution": false}
++ .venv/bin/python probe_langgraph.py 2>&1 | grep '^{'
+{"framework": "LangGraph", "pattern": "check_in_interrupt_node", "predicate_calls_at_resume": 1, "tool_executed": false, "stale_execution": false}
+{"framework": "LangGraph", "pattern": "decision_in_state", "predicate_calls_at_resume": 0, "tool_executed": true, "stale_execution": true}
++ .venv/bin/python probe_google_adk.py 2>&1 | grep '^{'
+{"framework": "Google ADK", "pattern": "predicate", "predicate_calls_at_resume": 3, "tool_executed": true, "stale_execution": true}
+{"framework": "Google ADK", "pattern": "in_tool_check", "predicate_calls_at_resume": 4, "tool_executed": false, "stale_execution": false}
+{"framework": "Google ADK", "pattern": "before_tool_callback", "predicate_calls_at_resume": 2, "tool_executed": false, "stale_execution": false}
++ .venv/bin/python probe_ptc_pydantic_ai.py 2>&1 | grep '^{'
+{"framework": "predict-then-compile-pydantic-ai", "pattern": "resume_after_tighten", "predicate_calls_at_resume": 1, "tool_executed": false, "stale_execution": false}
+{"framework": "predict-then-compile-pydantic-ai", "pattern": "resume_after_reason_change", "predicate_calls_at_resume": 1, "tool_executed": true, "stale_execution": false}
+{"framework": "predict-then-compile-pydantic-ai", "pattern": "resume_after_loosen", "predicate_calls_at_resume": 1, "tool_executed": true, "stale_execution": false}
++ .venv/bin/python source_refs.py
+pydantic_ai_predicate_skipped: pydantic-ai-slim 2.84.0 pydantic_ai/toolsets/approval_required.py:29
+pydantic_ai_predicate_bool: pydantic-ai-slim 2.84.0 pydantic_ai/toolsets/approval_required.py:22
+openai_agents_status_first: openai-agents 0.30.0 agents/run_internal/tool_execution.py:2118
+openai_agents_needs_approval_bool: openai-agents 0.30.0 agents/util/_approvals.py:50
+openai_agents_fingerprint_args: openai-agents 0.30.0 agents/_tool_invocation.py:212
+langgraph_node_reexecutes: langgraph 1.3.6 langgraph/types.py:991
+adk_predicate_rerun: google-adk 2.17.1 google/adk/tools/function_tool.py:528
+adk_confirmation_satisfies: google-adk 2.17.1 google/adk/tools/function_tool.py:533
+adk_predicate_bool: google-adk 2.17.1 google/adk/tools/function_tool.py:186
+ptc_pydantic_ai_recheck: predict-then-compile-pydantic-ai 0.1.0 predict_then_compile_pydantic_ai/_capability.py:179
++ .venv/bin/python run_experiments.py
+3108 distinct policy versions
+ptc {'versions': 3108, 'calls': 409, 'pairs': 1271172, 'mismatched_pairs': 0, 'seconds': 11.4}
+opa {'versions': 3108, 'calls': 409, 'pairs': 1271172, 'mismatched_pairs': 0, 'seconds': 55.1}
+cedar {'versions': 3108, 'calls': 409, 'pairs': 1271172, 'mismatched_pairs': 0, 'seconds': 151.4}
+rq2 done
+rq3 done
++ .venv/bin/python resume_checks.py
+('intact_tightened', 0.5, 'a_stored') ['execute', 'execute', 'execute']
+('intact_tightened', 0.5, 'b_reeval') ['block', 'block', 'block']
+('intact_tightened', 0.5, 'c_digest') ['block', 'block', 'block']
+('intact_tightened', 0.5, 'd_digest_decision') ['block', 'block', 'block']
+('intact_tightened', 0.5, 'e_ttl_1h') ['execute', 'execute', 'execute']
+('intact_tightened', 6.0, 'a_stored') ['execute', 'execute', 'execute']
+('intact_tightened', 6.0, 'b_reeval') ['block', 'block', 'block']
+('intact_tightened', 6.0, 'c_digest') ['block', 'block', 'block']
+('intact_tightened', 6.0, 'd_digest_decision') ['block', 'block', 'block']
+('intact_tightened', 6.0, 'e_ttl_1h') ['block', 'block', 'block']
+('missing', 0.5, 'a_stored') ['execute', 'execute', 'execute']
+('missing', 0.5, 'b_reeval') ['hold (LoadError)', 'hold (LoadError)', 'hold (LoadError)']
+('missing', 0.5, 'c_digest') ['hold (LoadError)', 'hold (LoadError)', 'hold (LoadError)']
+('missing', 0.5, 'd_digest_decision') ['hold (LoadError)', 'hold (LoadError)', 'hold (LoadError)']
+('missing', 0.5, 'e_ttl_1h') ['execute', 'execute', 'execute']
+('missing', 6.0, 'a_stored') ['execute', 'execute', 'execute']
+('missing', 6.0, 'b_reeval') ['hold (LoadError)', 'hold (LoadError)', 'hold (LoadError)']
+('missing', 6.0, 'c_digest') ['hold (LoadError)', 'hold (LoadError)', 'hold (LoadError)']
+('missing', 6.0, 'd_digest_decision') ['hold (LoadError)', 'hold (LoadError)', 'hold (LoadError)']
+('missing', 6.0, 'e_ttl_1h') ['hold (LoadError)', 'hold (LoadError)', 'hold (LoadError)']
+('unreadable', 0.5, 'a_stored') ['execute', 'execute', 'execute']
+('unreadable', 0.5, 'b_reeval') ['hold (LoadError)', 'hold (LoadError)', 'hold (LoadError)']
+('unreadable', 0.5, 'c_digest') ['hold (LoadError)', 'hold (LoadError)', 'hold (LoadError)']
+('unreadable', 0.5, 'd_digest_decision') ['hold (LoadError)', 'hold (LoadError)', 'hold (LoadError)']
+('unreadable', 0.5, 'e_ttl_1h') ['execute', 'execute', 'execute']
+('unreadable', 6.0, 'a_stored') ['execute', 'execute', 'execute']
+('unreadable', 6.0, 'b_reeval') ['hold (LoadError)', 'hold (LoadError)', 'hold (LoadError)']
+('unreadable', 6.0, 'c_digest') ['hold (LoadError)', 'hold (LoadError)', 'hold (LoadError)']
+('unreadable', 6.0, 'd_digest_decision') ['hold (LoadError)', 'hold (LoadError)', 'hold (LoadError)']
+('unreadable', 6.0, 'e_ttl_1h') ['hold (LoadError)', 'hold (LoadError)', 'hold (LoadError)']
+{
+ "machine": {
+  "python": "3.13.5",
+  "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+  "cpu_count": 8
+ },
+ "ptc_eval_warm": {
+  "n": 2000,
+  "median_us": 6.4,
+  "p95_us": 7.0
+ },
+ "ptc_load_and_eval": {
+  "n": 300,
+  "median_us": 1691.7,
+  "p95_us": 2152.2
+ },
+ "cedar_eval_warm": {
+  "n": 2000,
+  "median_us": 323.0,
+  "p95_us": 550.4
+ },
+ "opa_server_check": {
+  "decision": "ask",
+  "fired": [
+   "payment"
+  ]
+ },
+ "opa_eval_warm_http": {
+  "n": 2000,
+  "median_us": 430.6,
+  "p95_us": 681.4
+ },
+ "opa_eval_cli_cold": {
+  "n": 100,
+  "median_us": 11731.2,
+  "p95_us": 13402.4
+ },
+ "digest_read_sha256_ptc": {
+  "n": 2000,
+  "median_us": 5.1,
+  "p95_us": 5.3
+ },
+ "policy_file_bytes_ptc": 946,
+ "digest_read_sha256_opa": {
+  "n": 2000,
+  "median_us": 5.5,
+  "p95_us": 7.9
+ },
+ "policy_file_bytes_opa": 1415,
+ "digest_read_sha256_cedar": {
+  "n": 2000,
+  "median_us": 5.4,
+  "p95_us": 5.6
+ },
+ "policy_file_bytes_cedar": 1362
+}
++ .venv/bin/python make_paper_inputs.py
+244 macros
+all invariants hold
+
+real	3m55.746s
+user	3m46.273s
+sys	0m31.680s

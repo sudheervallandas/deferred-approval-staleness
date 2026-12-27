@@ -1,0 +1,9 @@
+3001 distinct policy versions
+ptc {'versions': 3001, 'pairs': 1227409, 'mismatched_pairs': 0, 'seconds': 10.6}
+opa {'versions': 3001, 'pairs': 1227409, 'mismatched_pairs': 0, 'seconds': 48.9}
+cedar {'versions': 3001, 'pairs': 1227409, 'mismatched_pairs': 0, 'seconds': 130.7}
+sensitivity done
+
+real	3m14.083s
+user	3m6.590s
+sys	0m26.222s

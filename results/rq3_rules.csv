@@ -1,0 +1,5 @@
+lam_per_hour,seed,approvals,changed,stale,drift,executed:a_stored,executed:b_reeval,executed:c_digest,executed:d_digest_decision,executed:e_ttl_1h,executed:e_ttl_4h,stale_exec:a_stored,stale_exec:b_reeval,stale_exec:c_digest,stale_exec:d_digest_decision,stale_exec:e_ttl_1h,stale_exec:e_ttl_4h,drift_exec:a_stored,drift_exec:b_reeval,drift_exec:c_digest,drift_exec:d_digest_decision,drift_exec:e_ttl_1h,drift_exec:e_ttl_4h,reprompts:a_stored,reprompts:b_reeval,reprompts:c_digest,reprompts:d_digest_decision,reprompts:e_ttl_1h,reprompts:e_ttl_4h,blocked:a_stored,blocked:b_reeval,blocked:c_digest,blocked:d_digest_decision,blocked:e_ttl_1h,blocked:e_ttl_4h
+0.01,all,10000,362,23,0,10000,9977,9699,9977,5708,7597,23,0,0,0,0,4,0,0,0,0,0,0,0,0,278,0,4269,2384,0,23,23,23,23,19
+0.05,all,10000,1193,205,25,10000,9795,8981,9770,5731,7694,205,0,0,0,9,35,25,25,0,0,2,4,0,0,814,25,4073,2136,0,205,205,205,196,170
+0.2,all,10000,2712,436,52,10000,9564,7853,9512,6123,7955,436,0,0,0,21,89,52,52,0,0,5,15,0,0,1711,52,3462,1698,0,436,436,436,415,347
+1.0,all,10000,4962,998,85,10000,9002,6735,8917,7121,8655,998,0,0,0,131,414,85,85,0,0,11,35,0,0,2267,85,2012,761,0,998,998,998,867,584

@@ -1,0 +1,56 @@
+{
+  "machine": {
+    "python": "3.13.5",
+    "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+    "cpu_count": 8
+  },
+  "ptc_eval_warm": {
+    "n": 2000,
+    "median_us": 6.4,
+    "p95_us": 7.0
+  },
+  "ptc_load_and_eval": {
+    "n": 300,
+    "median_us": 1691.7,
+    "p95_us": 2152.2
+  },
+  "cedar_eval_warm": {
+    "n": 2000,
+    "median_us": 323.0,
+    "p95_us": 550.4
+  },
+  "opa_server_check": {
+    "decision": "ask",
+    "fired": [
+      "payment"
+    ]
+  },
+  "opa_eval_warm_http": {
+    "n": 2000,
+    "median_us": 430.6,
+    "p95_us": 681.4
+  },
+  "opa_eval_cli_cold": {
+    "n": 100,
+    "median_us": 11731.2,
+    "p95_us": 13402.4
+  },
+  "digest_read_sha256_ptc": {
+    "n": 2000,
+    "median_us": 5.1,
+    "p95_us": 5.3
+  },
+  "policy_file_bytes_ptc": 946,
+  "digest_read_sha256_opa": {
+    "n": 2000,
+    "median_us": 5.5,
+    "p95_us": 7.9
+  },
+  "policy_file_bytes_opa": 1415,
+  "digest_read_sha256_cedar": {
+    "n": 2000,
+    "median_us": 5.4,
+    "p95_us": 5.6
+  },
+  "policy_file_bytes_cedar": 1362
+}

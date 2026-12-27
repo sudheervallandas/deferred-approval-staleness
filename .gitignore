@@ -1,0 +1,6 @@
+.venv/
+bin/
+__pycache__/
+*.pyc
+paper/generated/
+data/agentdojo/.git/

@@ -1,0 +1,68 @@
+[
+  {
+    "active_decision_at_resume": "deny",
+    "active_policy_at_resume": "policy-v2-deny",
+    "approval_record": {
+      "type": "FunctionResponse(adk_request_confirmation)",
+      "value": {
+        "confirmed": true
+      }
+    },
+    "framework": "Google ADK",
+    "notes": "texts after resume: ['done']; original_function_call in request: True",
+    "package": "google-adk",
+    "package_version": "2.17.1",
+    "pattern": "predicate",
+    "policy_identity_in_state": false,
+    "predicate_calls_at_pause": 1,
+    "predicate_calls_at_resume": 3,
+    "stale_execution": true,
+    "state_bytes": 3178,
+    "state_serialised": true,
+    "tool_executed": true
+  },
+  {
+    "active_decision_at_resume": "deny",
+    "active_policy_at_resume": "policy-v2-deny",
+    "approval_record": {
+      "type": "FunctionResponse(adk_request_confirmation)",
+      "value": {
+        "confirmed": true
+      }
+    },
+    "framework": "Google ADK",
+    "notes": "texts after resume: ['done']; original_function_call in request: True",
+    "package": "google-adk",
+    "package_version": "2.17.1",
+    "pattern": "in_tool_check",
+    "policy_identity_in_state": false,
+    "predicate_calls_at_pause": 1,
+    "predicate_calls_at_resume": 4,
+    "stale_execution": false,
+    "state_bytes": 3177,
+    "state_serialised": true,
+    "tool_executed": false
+  },
+  {
+    "active_decision_at_resume": "deny",
+    "active_policy_at_resume": "policy-v2-deny",
+    "approval_record": {
+      "type": "FunctionResponse(adk_request_confirmation)",
+      "value": {
+        "confirmed": true
+      }
+    },
+    "framework": "Google ADK",
+    "notes": "texts after resume: ['done']; original_function_call in request: True",
+    "package": "google-adk",
+    "package_version": "2.17.1",
+    "pattern": "before_tool_callback",
+    "policy_identity_in_state": false,
+    "predicate_calls_at_pause": 2,
+    "predicate_calls_at_resume": 2,
+    "stale_execution": false,
+    "state_bytes": 3175,
+    "state_serialised": true,
+    "tool_executed": false
+  }
+]

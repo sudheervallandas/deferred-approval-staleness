@@ -1,0 +1,134 @@
+[
+  {
+    "active_decision_at_resume": "deny",
+    "active_policy_at_resume": "policy-v2-deny",
+    "approval_record": {
+      "type": "RunState.context (function_tool_approvals, tool_invocations)",
+      "value": {
+        "function_tool_approvals": [
+          {
+            "agent": {
+              "name": "ops"
+            },
+            "decision": {
+              "approved": [
+                "call_1"
+              ],
+              "rejected": []
+            },
+            "tool_key": "delete_branch"
+          }
+        ],
+        "tool_invocations": {
+          "call_1": {
+            "approval_scope": "02a0071b4ec72042008ecf427cc88048fb849f4f3482a536d9ea95fe884b2ec3",
+            "completed": false,
+            "executed": false,
+            "fingerprint": "ebebecdd271adfaf59f3fd381ce64585bb704927cc61007b47cba63dc586d263",
+            "type": "function_call"
+          }
+        }
+      }
+    },
+    "framework": "OpenAI Agents SDK",
+    "notes": "final output: 'done'; top-level state keys: ['$schemaVersion', 'auto_previous_response_id', 'context', 'conversation_id', 'current_agent', 'current_response_generated_item_ownership', 'current_step', 'current_turn', 'current_turn_persisted_item_count', 'generated_items', 'generated_prompt_cache_key', 'generated_session_item_indexes', 'input_guardrail_results', 'last_model_response', 'last_processed_response', 'max_turns', 'model_responses', 'nested_history_owned_session_item_refs', 'no_active_agent_run', 'original_input']",
+    "package": "openai-agents",
+    "package_version": "0.30.0",
+    "pattern": "predicate",
+    "policy_identity_in_state": false,
+    "predicate_calls_at_pause": 1,
+    "predicate_calls_at_resume": 0,
+    "stale_execution": true,
+    "state_bytes": 8754,
+    "state_serialised": true,
+    "tool_executed": true
+  },
+  {
+    "active_decision_at_resume": "deny",
+    "active_policy_at_resume": "policy-v2-deny",
+    "approval_record": {
+      "type": "RunState.context (function_tool_approvals, tool_invocations)",
+      "value": {
+        "function_tool_approvals": [
+          {
+            "agent": {
+              "name": "ops"
+            },
+            "decision": {
+              "approved": [
+                "call_1"
+              ],
+              "rejected": []
+            },
+            "tool_key": "delete_branch"
+          }
+        ],
+        "tool_invocations": {
+          "call_1": {
+            "approval_scope": "02a0071b4ec72042008ecf427cc88048fb849f4f3482a536d9ea95fe884b2ec3",
+            "completed": false,
+            "executed": false,
+            "fingerprint": "ebebecdd271adfaf59f3fd381ce64585bb704927cc61007b47cba63dc586d263",
+            "type": "function_call"
+          }
+        }
+      }
+    },
+    "framework": "OpenAI Agents SDK",
+    "notes": "final output: 'done'; top-level state keys: ['$schemaVersion', 'auto_previous_response_id', 'context', 'conversation_id', 'current_agent', 'current_response_generated_item_ownership', 'current_step', 'current_turn', 'current_turn_persisted_item_count', 'generated_items', 'generated_prompt_cache_key', 'generated_session_item_indexes', 'input_guardrail_results', 'last_model_response', 'last_processed_response', 'max_turns', 'model_responses', 'nested_history_owned_session_item_refs', 'no_active_agent_run', 'original_input']",
+    "package": "openai-agents",
+    "package_version": "0.30.0",
+    "pattern": "in_tool_check",
+    "policy_identity_in_state": false,
+    "predicate_calls_at_pause": 1,
+    "predicate_calls_at_resume": 1,
+    "stale_execution": false,
+    "state_bytes": 8754,
+    "state_serialised": true,
+    "tool_executed": false
+  },
+  {
+    "active_decision_at_resume": "deny",
+    "active_policy_at_resume": "policy-v2-deny",
+    "approval_record": {
+      "type": "RunState.context (function_tool_approvals, tool_invocations)",
+      "value": {
+        "function_tool_approvals": [
+          {
+            "agent": {
+              "name": "ops"
+            },
+            "decision": {
+              "approved": [
+                "call_1"
+              ],
+              "rejected": []
+            },
+            "tool_key": "delete_branch"
+          }
+        ],
+        "tool_invocations": {
+          "call_1": {
+            "approval_scope": "02a0071b4ec72042008ecf427cc88048fb849f4f3482a536d9ea95fe884b2ec3",
+            "completed": false,
+            "executed": false,
+            "fingerprint": "ebebecdd271adfaf59f3fd381ce64585bb704927cc61007b47cba63dc586d263",
+            "type": "function_call"
+          }
+        }
+      }
+    },
+    "framework": "OpenAI Agents SDK",
+    "notes": "final output: 'done'; top-level state keys: ['$schemaVersion', 'auto_previous_response_id', 'context', 'conversation_id', 'current_agent', 'current_response_generated_item_ownership', 'current_step', 'current_turn', 'current_turn_persisted_item_count', 'generated_items', 'generated_prompt_cache_key', 'generated_session_item_indexes', 'input_guardrail_results', 'last_model_response', 'last_processed_response', 'max_turns', 'model_responses', 'nested_history_owned_session_item_refs', 'no_active_agent_run', 'original_input']",
+    "package": "openai-agents",
+    "package_version": "0.30.0",
+    "pattern": "tool_input_guardrail",
+    "policy_identity_in_state": false,
+    "predicate_calls_at_pause": 1,
+    "predicate_calls_at_resume": 1,
+    "stale_execution": false,
+    "state_bytes": 8754,
+    "state_serialised": true,
+    "tool_executed": false
+  }
+]

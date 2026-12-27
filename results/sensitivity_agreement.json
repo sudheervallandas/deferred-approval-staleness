@@ -1,0 +1,20 @@
+{
+  "ptc": {
+    "versions": 3001,
+    "pairs": 1227409,
+    "mismatched_pairs": 0,
+    "seconds": 10.6
+  },
+  "opa": {
+    "versions": 3001,
+    "pairs": 1227409,
+    "mismatched_pairs": 0,
+    "seconds": 48.9
+  },
+  "cedar": {
+    "versions": 3001,
+    "pairs": 1227409,
+    "mismatched_pairs": 0,
+    "seconds": 130.7
+  }
+}

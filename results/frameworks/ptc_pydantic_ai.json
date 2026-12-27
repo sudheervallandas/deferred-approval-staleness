@@ -1,0 +1,99 @@
+[
+  {
+    "deferred_metadata_keys": [
+      "args",
+      "error",
+      "fired_rules",
+      "intervention",
+      "matched",
+      "outcome",
+      "policy_id",
+      "reason",
+      "record",
+      "tool_name"
+    ],
+    "framework": "predict-then-compile-pydantic-ai",
+    "package": "predict-then-compile-pydantic-ai",
+    "package_version": "0.1.0",
+    "pattern": "resume_after_tighten",
+    "pause_fired": [
+      "side_effect_severity_4"
+    ],
+    "pause_intervention": "Request Human Approval",
+    "pause_policy_id": "coding-agent-starter",
+    "policy_identity_in_state": false,
+    "predicate_calls_at_resume": 1,
+    "ptc_version": "2.4.0",
+    "resume_fired": [
+      "side_effect_severity_4"
+    ],
+    "resume_intervention": "Abstain / Block",
+    "resume_outcome": "denied",
+    "stale_execution": false,
+    "tool_executed": false
+  },
+  {
+    "deferred_metadata_keys": [
+      "args",
+      "error",
+      "fired_rules",
+      "intervention",
+      "matched",
+      "outcome",
+      "policy_id",
+      "reason",
+      "record",
+      "tool_name"
+    ],
+    "framework": "predict-then-compile-pydantic-ai",
+    "package": "predict-then-compile-pydantic-ai",
+    "package_version": "0.1.0",
+    "pattern": "resume_after_reason_change",
+    "pause_fired": [
+      "side_effect_severity_4"
+    ],
+    "pause_intervention": "Request Human Approval",
+    "pause_policy_id": "coding-agent-starter",
+    "policy_identity_in_state": false,
+    "predicate_calls_at_resume": 1,
+    "ptc_version": "2.4.0",
+    "resume_fired": [
+      "mcp_side_effect_review"
+    ],
+    "resume_intervention": "Request Human Approval",
+    "resume_outcome": "allowed",
+    "stale_execution": false,
+    "tool_executed": true
+  },
+  {
+    "deferred_metadata_keys": [
+      "args",
+      "error",
+      "fired_rules",
+      "intervention",
+      "matched",
+      "outcome",
+      "policy_id",
+      "reason",
+      "record",
+      "tool_name"
+    ],
+    "framework": "predict-then-compile-pydantic-ai",
+    "package": "predict-then-compile-pydantic-ai",
+    "package_version": "0.1.0",
+    "pattern": "resume_after_loosen",
+    "pause_fired": [
+      "side_effect_severity_4"
+    ],
+    "pause_intervention": "Request Human Approval",
+    "pause_policy_id": "coding-agent-starter",
+    "policy_identity_in_state": false,
+    "predicate_calls_at_resume": 1,
+    "ptc_version": "2.4.0",
+    "resume_fired": [],
+    "resume_intervention": "Proceed",
+    "resume_outcome": "allowed",
+    "stale_execution": false,
+    "tool_executed": true
+  }
+]
